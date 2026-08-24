@@ -51,7 +51,7 @@ export const messages = {
       title: {
         main: 'Tu proyecto web',
         highlight1: 'en buenas manos,',
-        connector: 'con buen criterio y',
+        connector: 'con buen estilo y',
         highlight2: 'sin complicaciones.'
       },
       subtitle: 'Ingeniería de software e interfaces fluidas con Vue 3, Nuxt 3 y TypeScript. Construyo productos digitales de alto rendimiento para startups y empresas globales desde Colombia.',
@@ -337,7 +337,7 @@ export const messages = {
       title: {
         main: 'Your web project',
         highlight1: 'in good hands,',
-        connector: 'crafted well and',
+        connector: 'with real style and',
         highlight2: 'stress-free.'
       },
       subtitle: 'Full-Stack Software Engineer specializing in Vue 3, Nuxt 3, and TypeScript. Crafting lightning-fast digital products and scalable web architectures.',
