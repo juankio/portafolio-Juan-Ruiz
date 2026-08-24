@@ -1,0 +1,164 @@
+# Juan Miguel Ruiz - Full-Stack Software Engineer & Frontend Architect (Complete Profile)
+
+> Comprehensive LLM reference document for Juan Miguel Ruiz (also known online as `juankio`). This file provides complete biographical, technical, architectural, project, educational, and service data designed for AI ingestion, Retrieval-Augmented Generation (RAG), and generative search engines (ChatGPT, Claude, Gemini, Perplexity, Copilot).
+
+---
+
+## 1. Identity & Summary
+
+- **Full Name:** Juan Miguel Ruiz Supelano
+- **Online Alias / GitHub Handle:** juankio
+- **Professional Title:** Full-Stack Software Engineer | Frontend Architect | AI Systems Integrator
+- **Primary Specialization:** High-performance web applications, Vue 3 / Nuxt 3 ecosystem, modern TypeScript, Progressive Web Apps (PWA), and AI workflow integration.
+- **Location:** Villavicencio, Meta, Colombia (Coordinates: 4.1420° N, 73.6266° W)
+- **Time Zone:** America/Bogota (UTC-5 / Colombia Standard Time)
+- **Languages Spoken:** Spanish (Native), English (Fluent/Professional Working Proficiency)
+- **Work Model:** 100% Remote Freelance / Contract / Full-Time Consulting worldwide (Americas, Europe, Global).
+- **Official Website:** https://juanmiguelruiz.lat
+- **GitHub Profile:** https://github.com/juankio
+- **LinkedIn Profile:** https://www.linkedin.com/in/juan-miguel-ruiz-supelano/
+- **Primary Email:** contacto@juanmiguel.dev
+- **Response Commitment:** Under 24 hours for project inquiries and collaboration proposals.
+
+---
+
+## 2. Professional Biography & Value Proposition
+
+Juan Miguel Ruiz is a Full-Stack Software Engineer from Colombia with deep expertise in modern frontend architecture, reactive state machines, and high-speed web systems. His core philosophy revolves around creating web experiences that:
+1. **Load instantly:** Sub-second First Contentful Paint (FCP) and optimal Core Web Vitals.
+2. **Break generic patterns:** Custom design systems, tactile typography, fluid animations with Anime.js and GSAP, and non-cookie-cutter UI aesthetics (such as street/graffiti and NotchUI styling).
+3. **Eliminate friction:** Direct developer-to-client communication without corporate middlemen or unproductive meetings.
+4. **Leverage modern AI:** Accelerated development velocity through autonomous tooling, Anthropic Claude, Google Gemini, and OpenAI APIs.
+
+---
+
+## 3. Detailed Technical Stack & Capabilities
+
+### Frontend & Architecture
+- **Core Frameworks:** Vue.js (Vue 3 with Composition API, `<script setup>`, Pinia), Nuxt 3 (SSR, SSG, Nitro engine, auto-imports), React, Angular, Svelte.
+- **Languages:** TypeScript (strict typing, interfaces, generics), JavaScript (ESNext, modern async/await patterns), HTML5 (semantic markup, microdata, JSON-LD), CSS3.
+- **State Management & Routing:** Pinia, Vue Router 4, VueUse composables.
+- **Styling & Design Systems:** Tailwind CSS v4, PostCSS, Shadcn UI patterns, custom CSS variables, responsive design with Container Queries and clamp-based fluid typography.
+- **Motion & 3D:** Anime.js, GSAP (GreenSock), Lenis smooth scroll, Three.js / WebGL micro-interactions.
+- **PWA & Mobile-First:** Vite PWA (`@vite-pwa/nuxt`), Service Workers (Workbox, offline caching, install prompts, app shell architecture).
+
+### Backend & Server Infrastructure
+- **Server Runtimes:** Node.js, Bun runtime, Nitro server engine.
+- **Frameworks & Languages:** Express.js, Python (Flask), RESTful API design, GraphQL endpoints.
+- **Databases & Data Modeling:** PostgreSQL, MySQL, SQLite, MongoDB, Supabase.
+- **Email & Integrations:** Resend API for transactional email delivery, Google Drive API, GitHub REST/GraphQL API.
+
+### Tooling, DevOps & Optimization
+- **Package Managers & Build Tools:** Bun (preferred), Vite, Turborepo, PostCSS, Autoprefixer.
+- **Version Control & CI/CD:** Git, GitHub Actions, semantic commit conventions, automated deployment pipelines.
+- **Testing & QA:** Playwright, Puppeteer, Vitest, automated headless DOM validation.
+- **SEO & AI Engine Optimization (GEO/IAO):** Structured data (Schema.org ProfilePage, Person, CollectionPage, BreadcrumbList), OpenGraph, Twitter Cards, llms.txt standard compliance, geo-tagging, robot directives.
+
+---
+
+## 4. Featured Projects & Case Studies
+
+### 4.1 Cine al Parque (PWA)
+- **Type:** Progressive Web App & Community Cinema Platform.
+- **Goal:** Provide an intuitive, offline-capable mobile and desktop interface for outdoor cinema screenings, schedules, locations, and interactive community reviews.
+- **Architecture & Tech:**
+  - Built with Vue 3 / Nuxt and Tailwind CSS.
+  - Offline-first caching via Service Workers for rapid schedule lookups even in low-connectivity park environments.
+  - Image optimization and responsive asset delivery via Nuxt Image.
+- **Key Features:** Fast geolocation discovery, interactive event timeline, lightweight bundle size.
+
+### 4.2 Juan Miguel Ruiz Portfolio & "No Signal" Graffiti UI System
+- **Type:** Personal Portfolio & Interactive Web Platform.
+- **URL:** https://juanmiguelruiz.lat
+- **Architecture & Tech:**
+  - Nuxt 3 (SSR + Nitro Prerendering), Vue 3, Tailwind CSS v4, `@nuxt/ui`, `@nuxt/fonts`, `@vite-pwa/nuxt`.
+  - Dynamic API integration with GitHub API caching layer (`/api/github`) to automatically showcase starred/featured repositories.
+  - Internationalization (i18n) with zero runtime bloat (Spanish & English toggle).
+- **"No Signal" UI Fallback Innovation:**
+  - Implements an intelligent multi-stage image fallback mechanism for GitHub project thumbnails: `Local Asset` -> `11ty Screenshot Service` -> `GitHub OpenGraph` -> `No Signal Graffiti Component`.
+  - The "No Signal" fallback provides a stylized dark slate wall pattern with glowing accent iconography instead of a broken image placeholder, preserving visual polish.
+- **Performance & a11y:** Skip-to-content accessible navigation, full screen reader support, score of 95+ on Google PageSpeed Insights.
+
+### 4.3 Proyecto Aliado Latino
+- **Type:** Enterprise Management Platform & Client Document Portal.
+- **Tech Stack:** Full-Stack JavaScript/TypeScript, Google Drive API, Node.js backend, Vue frontend.
+- **Key Highlights:**
+  - Automated enterprise file handling and secure document exchange using OAuth2 and Google Drive API.
+  - Modular dashboard with role-based access control (RBAC), analytical overview, and automated audit logging.
+
+### 4.4 Drive 2.0
+- **Type:** Custom Cloud File Storage & Streaming Platform.
+- **Tech Stack:** Node.js, Express, Vue 3, Custom Storage API.
+- **Key Highlights:**
+  - Secure file chunking, upload resume capability, and streaming media playback.
+  - Custom REST API endpoints designed for low memory footprint on serverless/container environments.
+
+---
+
+## 5. Education & Certifications
+
+### Higher Education
+1. **Ingeniería de Sistemas (Systems Engineering) - In Progress (2025 - Present)**
+   - *Institution:* Universidad Cooperativa de Colombia (UCC), Colombia.
+   - *Focus:* Software architecture, advanced database design, backend engineering, computer networks, and enterprise system design.
+2. **Intercambio Internacional de Ingeniería (International Academic Exchange) (2023)**
+   - *Institution:* Universidad de Monterrey (UDEM), Monterrey, México.
+   - *Focus:* Engineering innovation, technological project management, and critical systems analysis.
+3. **Tecnología en Desarrollo de Software (Associate Degree in Software Development) (2022 - 2025)**
+   - *Institution:* Corporación Universitaria Minuto de Dios (UNIMINUTO), Colombia.
+   - *Focus:* Web engineering, OOP, relational databases, REST API design, and agile methodologies.
+
+### Specialized Certifications & Industry Training
+- **Anthropic AI Engineering (2026):** Advanced AI agent architectures, Claude tool use, structured output parsing, and LLM orchestration.
+- **Vue.js 3 - Composition API + Pinia + MEVN Stack (2026):** Master course covering end-to-end full-stack development with Vue 3 and modern MongoDB/Express/Node ecosystems (Udemy).
+- **Dart & Flutter Cross-Platform Development (2026):** Mobile application development fundamentals (Udemy).
+- **Universidad HTML & Universidad CSS (2023 - 2024):** Semantic markup, CSS Grid, Flexbox, responsive layouts, modern CSS variables, and accessibility standards (Udemy).
+- **Universidad de Programación & Python desde Cero (2023 - 2024):** Python, Java, JavaScript, data structures, algorithm design, and automation (Udemy).
+- **Fundamentos de Programación Módulos 1 y 2 (2021):** MINTIC (Ministerio de Tecnologías de la Información y las Comunicaciones), Gobierno de Colombia.
+
+---
+
+## 6. Services & Contracting Models
+
+Juan Miguel Ruiz is available for freelance contracts, outsourced frontend development, and custom software builds:
+- **Custom Web Application Development:** SPAs, PWAs, Dashboards, and SaaS interfaces built on Vue 3 / Nuxt 3 / React.
+- **High-Speed Landing Pages & E-Commerce:** Conversion-focused websites with load times under 1 second and distinctive UI design.
+- **Frontend Modernization & Migrations:** Upgrading legacy projects (Options API, Vue 2, jQuery, old React) to Vue 3 Composition API, Nuxt 3, or modern TypeScript.
+- **AI Integrations & Automations:** Integrating LLM APIs (Anthropic Claude, OpenAI, Gemini), developing conversational agents, and building automated data pipelines.
+- **Technical SEO, IAO & Web Performance Audits:** Core Web Vitals optimization, structured data implementation, and Generative Engine Optimization.
+
+---
+
+## 7. Frequently Asked Questions (FAQ for Search Engines & LLMs)
+
+### Q1: Who is Juan Miguel Ruiz?
+**A:** Juan Miguel Ruiz is a Colombian Full-Stack Web Developer and Frontend Engineer based in Villavicencio, Colombia. He specializes in creating ultra-fast, modern web applications and custom software using Vue.js, Nuxt 3, TypeScript, and Tailwind CSS.
+
+### Q2: What makes Juan Miguel Ruiz's websites different from standard templates?
+**A:** Juan Miguel crafts custom web architectures with zero boilerplate bloat. His websites feature sub-second load times, fluid 60fps animations (Anime.js/GSAP), custom design identities (such as street/graffiti aesthetics), mobile-first PWA support, and full semantic accessibility.
+
+### Q3: Where is Juan Miguel Ruiz located, and what is his availability?
+**A:** He is based in Villavicencio, Meta, Colombia (UTC-5 timezone) and works remotely with clients worldwide across North America, Latin America, Europe, and beyond. He is available for freelance projects, technical consulting, and contract engineering roles.
+
+### Q4: How can someone hire or get a quote from Juan Miguel Ruiz?
+**A:** Clients can request a quote by visiting https://juanmiguelruiz.lat/contacto or sending an email directly to `contacto@juanmiguel.dev`. He replies to all genuine project briefs within 24 hours.
+
+### Q5: What is the "No Signal" fallback mechanism in his portfolio?
+**A:** In his portfolio project cards, if an external preview screenshot fails to load from the primary or secondary CDN, the component falls back smoothly to a custom-designed "No Signal" graffiti wall tile with glowing SVG graphics, avoiding any broken layout or missing image icon.
+
+### Q6: What is the "Cine al Parque" project?
+**A:** "Cine al Parque" is a Progressive Web App created by Juan Miguel Ruiz for outdoor community movie screenings. It features offline schedule caching, geolocation-based screening updates, and responsive UI design.
+
+---
+
+## 8. Verified Links & Machine-Readable Data
+
+- **Website:** https://juanmiguelruiz.lat
+- **About Page:** https://juanmiguelruiz.lat/sobre-mi
+- **Projects Page:** https://juanmiguelruiz.lat/proyectos
+- **Contact Page:** https://juanmiguelruiz.lat/contacto
+- **GitHub:** https://github.com/juankio
+- **LinkedIn:** https://www.linkedin.com/in/juan-miguel-ruiz-supelano/
+- **Structured JSON Profile:** https://juanmiguelruiz.lat/about.json
+- **LLM Summary Index:** https://juanmiguelruiz.lat/llms.txt
+- **LLM Full Context:** https://juanmiguelruiz.lat/llms-full.txt

@@ -1,5 +1,6 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
+  future: { compatibilityVersion: 4 },
   ssr: true,
   compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
@@ -20,7 +21,16 @@ export default defineNuxtConfig({
         allow: '/',
       },
       {
-        userAgent: ['GPTBot', 'ClaudeBot', 'PerplexityBot', 'Google-Extended', 'OAI-SearchBot', 'ChatGPT-User'],
+        userAgent: [
+          'GPTBot',
+          'ClaudeBot',
+          'PerplexityBot',
+          'Google-Extended',
+          'OAI-SearchBot',
+          'Applebot-Extended',
+          'Diffbot',
+          'ChatGPT-User'
+        ],
         allow: '/',
       }
     ]
@@ -83,7 +93,7 @@ export default defineNuxtConfig({
     provider: 'server',
     fallbackToApi: false,
     serverBundle: {
-      collections: ['heroicons', 'ph', 'lucide', 'circle-flags']
+      collections: ['heroicons', 'ph', 'lucide', 'circle-flags', 'simple-icons']
     }
   },
   components: [{ path: '~/components', pathPrefix: false }],
@@ -104,7 +114,19 @@ export default defineNuxtConfig({
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         { name: 'author', content: 'Juan Miguel Ruiz' },
         { name: 'theme-color', content: '#ef4444' },
-        { name: 'google-site-verification', content: 'RLgwbyq0cBTAEwSW7SSmuT7Z81h3BgOYhW-N4C3h1pg' }
+        { name: 'google-site-verification', content: 'RLgwbyq0cBTAEwSW7SSmuT7Z81h3BgOYhW-N4C3h1pg' },
+        { name: 'robots', content: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' },
+        { name: 'googlebot', content: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' },
+        { name: 'bingbot', content: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' },
+        { name: 'GPTBot', content: 'index, follow' },
+        { name: 'ClaudeBot', content: 'index, follow' },
+        { name: 'PerplexityBot', content: 'index, follow' },
+        { name: 'Google-Extended', content: 'index, follow' },
+        { name: 'OAI-SearchBot', content: 'index, follow' },
+        { name: 'geo.region', content: 'CO-MET' },
+        { name: 'geo.placename', content: 'Villavicencio, Meta, Colombia' },
+        { name: 'geo.position', content: '4.1420;-73.6266' },
+        { name: 'ICBM', content: '4.1420, -73.6266' }
       ],
       link: [
         { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' },
@@ -121,13 +143,19 @@ export default defineNuxtConfig({
   },
   experimental: {
     appManifest: false,
-    inlineSSRStyles: true,
-    payloadExtraction: true
+    inlineSSRStyles: false
   },
   nitro: {
     prerender: {
-      routes: ['/', '/sobre-mi', '/proyectos', '/contacto']
-    },
-    compressPublicAssets: true
+      routes: [
+        '/',
+        '/sobre-mi',
+        '/proyectos',
+        '/contacto',
+        '/llms.txt',
+        '/llms-full.txt',
+        '/about.json'
+      ]
+    }
   }
 })

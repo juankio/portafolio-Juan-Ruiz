@@ -1,5 +1,15 @@
-User-Agent: *
+User-agent: *
 Allow: /
-Disallow: /api/
+
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+User-agent: Google-Extended
+User-agent: OAI-SearchBot
+User-agent: Applebot-Extended
+User-agent: Diffbot
+User-agent: ChatGPT-User
+Allow: /
 
 Sitemap: https://juanmiguelruiz.lat/sitemap.xml
+

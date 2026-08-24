@@ -3,244 +3,284 @@ export const messages = {
     seo: {
       locale: 'es_CO',
       index: {
-        title: 'Juan Miguel Ruiz | Creación de Páginas Web Rápidas y Software | Colombia',
-        description: 'Juan Miguel Ruiz es un desarrollador web Full-Stack en Colombia que trabaja de forma remota para todo el mundo. Creador de páginas web ultrarrápidas, tiendas online y aplicaciones a medida con Vue y Angular.',
-        keywords: 'desarrollador web colombia, freelancer remoto, paginas web rapidas, crear pagina web colombia, programador angular colombia, programador vue remoto, desarrollo frontend internacional, creador de sitios web, tiendas virtuales, inteligencia artificial, Juan Miguel Ruiz, juankio',
-        ogTitle: 'Juan Miguel Ruiz | Desarrollador Web Colombia & Remoto',
-        ogDescription: 'Juan Miguel Ruiz: Desarrollador freelance basado en Colombia creando páginas web ultrarrápidas y aplicaciones modernas para clientes de todo el mundo.',
-        twitterTitle: 'Juan Miguel Ruiz | Desarrollador Web Colombia & Remoto',
-        twitterDescription: 'Creación de páginas web, tiendas online y software. Diseños rápidos, modernos y hechos a medida.'
+        title: 'Juan Miguel Ruiz | Ingeniero Full-Stack & Especialista Vue/Nuxt',
+        description: 'Juan Miguel Ruiz es Ingeniero de Software Full-Stack en Colombia. Especializado en Vue 3, Nuxt 3, TypeScript y arquitecturas web de alto rendimiento para clientes globales.',
+        keywords: 'ingeniero de software, desarrollador full-stack, vue 3, nuxt 3, typescript, frontend architect, desarrollo web colombia, software engineer remote, pwa specialist, Juan Miguel Ruiz, juankio',
+        ogTitle: 'Juan Miguel Ruiz | Ingeniero Full-Stack & Especialista Vue/Nuxt',
+        ogDescription: 'Ingeniería de software, arquitecturas escalables e interfaces fluidas con Vue 3, Nuxt 3 y TypeScript.',
+        twitterTitle: 'Juan Miguel Ruiz | Ingeniero Full-Stack & Especialista Vue/Nuxt',
+        twitterDescription: 'Ingeniería de software, arquitecturas escalables e interfaces fluidas con Vue 3, Nuxt 3 y TypeScript.'
       },
       about: {
-        title: 'Sobre mí — Juan Miguel | Desarrollador Web Remoto (Colombia)',
-        description: 'Conoce a Juan Miguel Ruiz, desarrollador freelance en Colombia. Especializado en crear páginas web rápidas y aplicaciones escalables con Vue, Nuxt y Angular para clientes a nivel global.',
-        keywords: 'quien es juan miguel ruiz, programador colombiano, desarrollador remoto colombia, experto en angular, experto en vue, experto web, servicios de desarrollo web internacional, perfil profesional programador',
-        ogTitle: 'Sobre Juan Miguel | Desarrollador Web Colombia',
-        ogDescription: 'Conoce mi perfil como desarrollador web freelance en Colombia, trabajando remotamente en proyectos de alto rendimiento a nivel internacional.'
+        title: 'Sobre mí — Juan Miguel Ruiz | Ingeniero de Software',
+        description: 'Conoce a Juan Miguel Ruiz: Ingeniero de Software Full-Stack especializado en arquitecturas web escalables con Vue 3, Nuxt 3 y TypeScript para equipos y empresas globales.',
+        keywords: 'juan miguel ruiz, ingeniero de software colombia, arquitecto frontend, perfil profesional, desarrollador nuxt, desarrollador vue, typescript developer',
+        ogTitle: 'Sobre Juan Miguel Ruiz | Ingeniero de Software',
+        ogDescription: 'Perfil profesional, trayectoria técnica y stack moderno de Juan Miguel Ruiz.'
       },
       projects: {
-        title: 'Proyectos — Ejemplos de Páginas Web y Tiendas Online',
-        description: 'Mira mis últimos proyectos: páginas web que cargan rápido, tiendas online y aplicaciones creadas para negocios. Si necesitas una web, mira mis trabajos.',
-        keywords: 'ejemplos de paginas web, portafolio de paginas web, ver paginas web creadas, tiendas online ejemplos, como queda una pagina web, proyectos de software a medida, aplicaciones web ejemplos, Juan Miguel Ruiz proyectos',
-        ogTitle: 'Portafolio de Páginas Web | Juan Miguel Ruiz',
-        ogDescription: 'Explora las páginas web, tiendas y sistemas rápidos que he construido para distintos clientes.'
+        title: 'Proyectos — Juan Miguel Ruiz | Software & Aplicaciones Web',
+        description: 'Explora proyectos de software, aplicaciones web de alto rendimiento y arquitecturas escalables construidas con Vue 3, Nuxt 3 y TypeScript.',
+        keywords: 'proyectos software, portafolio desarrollo web, aplicaciones nuxt, pwa examples, frontend architecture, Juan Miguel Ruiz proyectos',
+        ogTitle: 'Portafolio de Software & Proyectos | Juan Miguel Ruiz',
+        ogDescription: 'Plataformas web, aplicaciones interactivas y arquitecturas de alto rendimiento.'
       },
       contact: {
-        title: 'Contacto — Cotiza tu Proyecto Web | Remoto / Global',
-        description: '¿Buscas un desarrollador web remoto en Colombia? Escríbeme y cotizamos tu idea de aplicación, sitio web o tienda online. Trabajo con clientes en Latinoamérica y todo el mundo.',
-        keywords: 'contratar programador colombia, desarrollador web remoto, cotizar proyecto web, programador vue freelance, contacto desarrollador frontend, outsourcing colombia software',
-        ogTitle: 'Contacto | Juan Miguel Ruiz Desarrollador',
-        ogDescription: 'Contrátame para tu próximo proyecto web. Desarrollador basado en Colombia trabajando con clientes a nivel mundial.'
+        title: 'Contacto — Juan Miguel Ruiz | Consultoría & Desarrollo',
+        description: 'Conversemos sobre tu próximo producto digital o arquitectura de software. Disponible para consultoría y desarrollo de proyectos de alto impacto a nivel global.',
+        keywords: 'contratar ingeniero software, consultoria web, desarrollo full-stack, contacto juan miguel ruiz, freelance software engineer',
+        ogTitle: 'Contacto | Juan Miguel Ruiz',
+        ogDescription: 'Inicia una conversación directa sobre arquitectura, desarrollo de software y productos digitales.'
       },
       schema: {
-        jobTitle: 'Full-Stack Web Developer',
-        description: 'Juan Miguel Ruiz es un desarrollador Full-Stack freelance radicado en Colombia, enfocado en el diseño y desarrollo de aplicaciones web de alto rendimiento y soluciones personalizadas utilizando Vue.js, Nuxt 3, React y Angular.',
-        occupation: 'Web Developer'
+        jobTitle: 'Full-Stack Software Engineer',
+        description: 'Juan Miguel Ruiz es un Ingeniero de Software Full-Stack radicado en Colombia, especializado en el diseño y construcción de plataformas web de alto rendimiento con Vue 3, Nuxt 3, TypeScript y arquitecturas backend modernas.',
+        occupation: 'Software Engineer'
       }
     },
     nav: {
-      links: { home: 'Inicio', about: 'Sobre mi', projects: 'Proyectos', contact: 'Contacto' },
+      links: { home: 'Inicio', about: 'Sobre mí', projects: 'Proyectos', contact: 'Contacto' },
       ctaProjects: 'Ver proyectos',
       themeToggle: 'Cambiar modo',
       skipToContent: 'Saltar al contenido principal'
     },
     hero: {
-      availability: 'Abierto a nuevos proyectos',
+      availability: 'Disponible para nuevos proyectos',
       name: 'Juan Miguel Ruiz Supelano',
       tagline: 'Juan Miguel Ruiz Supelano',
       title: {
-        main: 'Hago webs',
-        highlight1: 'rapidas',
-        connector: 'que no se sienten',
-        highlight2: 'genericas.'
+        main: 'Construyo software web',
+        highlight1: 'ultrarrápido',
+        connector: 'y con carácter',
+        highlight2: 'propio.'
       },
-      subtitle: 'Desarrollador Web Full-Stack en Colombia, especializado en ecosistemas Vue/Nuxt. Creo interfaces ultrarrápidas y experiencias de usuario que convierten, uniendo buen diseño y rendimiento técnico.',
+      subtitle: 'Ingeniería de software e interfaces fluidas con Vue 3, Nuxt 3 y TypeScript. Construyo productos digitales de alto rendimiento para startups y empresas globales desde Colombia.',
       rolePrefix: 'Soy',
-      rotatingWords: ['Frontend Developer', 'Disenador de UI', 'Dev 10x con IA', 'Builder de PWAs', 'Dev que si responde'],
+      rotatingWords: ['Full-Stack Engineer', 'Especialista en Nuxt & Vue', 'Arquitecto de UI/UX', 'AI-Driven Developer', 'PWA Specialist'],
       ctas: { projects: 'Ver proyectos', contact: 'Hablemos' },
       cards: [
-        { label: 'Stack', value: 'Vue - Nuxt - Tailwind' },
-        { label: 'Manias', value: 'Rendimiento y a11y' },
-        { label: 'Estado', value: 'Tomando proyectos' }
+        { label: 'Stack Core', value: 'Vue · Nuxt · TypeScript' },
+        { label: 'Enfoque', value: 'Rendimiento y a11y' },
+        { label: 'Disponibilidad', value: 'Proyectos y Consultoría' }
       ]
     },
     about: {
-      sectionTitle: 'Sobre mi',
+      sectionTitle: 'Sobre mí',
       headline: {
-        lead: 'Diseno y codigo,',
+        lead: 'Diseño y código,',
         accent: 'sin intermediarios',
-        tail: 'ni reuniones eternas.'
+        tail: 'ni burocracia.'
       },
       intro:
-        'Juan Miguel Ruiz es un desarrollador web Full-Stack radicado en Villavicencio, Colombia, especializado en la creación de aplicaciones de alto rendimiento con Vue.js y Nuxt. Con un enfoque en interfaces de usuario fluidas y optimización para IA, diseña y programa soluciones completas, sin intermediarios ni reuniones innecesarias.',
-      chips: ['Vue & Nuxt', 'React & Svelte', 'Angular', 'GraphQL', 'SQL & Postgres', 'Claude & Gemini AI', 'Three.js / WebGL', 'Docker & AWS', 'Tailwind', 'Cafe negro'],
-      availability: 'Abierto',
-      skillsTitle: 'Habilidades',
+        'Juan Miguel Ruiz es un Ingeniero de Software Full-Stack radicado en Colombia, especializado en la creación de aplicaciones web escalables y de alto rendimiento con Vue 3, Nuxt 3 y TypeScript. Con un enfoque riguroso en interfaces fluidas, accesibilidad y arquitecturas modernas, lidera el ciclo completo de producto sin fricción ni capas innecesarias.',
+      chips: ['Vue & Nuxt', 'TypeScript', 'React & Svelte', 'Angular', 'GraphQL', 'SQL & Postgres', 'AI Agents & LLMs', 'Three.js / WebGL', 'Docker & AWS', 'Tailwind CSS'],
+      availability: 'Disponible',
+      skillsTitle: 'Habilidades & Arquitectura',
       summary: [
-        { label: 'Frontend', value: 'Vue · Nuxt · React · Svelte · Angular' },
-        { label: 'Backend & BD', value: 'Node · GraphQL · SQL · Postgres · Docker' },
-        { label: 'IA & Motion', value: 'Claude · Gemini · Three.js · GSAP' }
+        { label: 'Frontend', value: 'Vue 3 · Nuxt 3 · TypeScript · React · Angular' },
+        { label: 'Backend & Data', value: 'Node.js · GraphQL · PostgreSQL · MongoDB · Docker' },
+        { label: 'IA & Motion', value: 'Claude · Gemini · Three.js · Anime.js' }
       ],
       skills: [
         {
-          title: 'Frontend Omnipotente',
-          copy: 'Domino Vue, Nuxt, React, Svelte y Angular. Interfaces construidas con Tailwind que no se rompen. Estados perfectos y 3D en la web con Three.js y WebGL.'
+          title: 'Arquitectura Frontend & UI',
+          copy: 'Especialista en Vue 3, Nuxt 3 y TypeScript. Sistemas de diseño modulares con Tailwind CSS, gestión de estado predecible y renderizado 3D interactivo con Three.js y WebGL.'
         },
         {
           title: 'Rendimiento y Motion',
-          copy: 'Animaciones mantequilla con GSAP y Anime.js sin matar el FPS. PWAs ultrarrápidas y un SEO técnico que le gana a la competencia.'
+          copy: 'Animaciones fluidas a 60fps con Anime.js y GSAP sin comprometer rendimiento. Progressive Web Apps instantáneas y optimización integral de Core Web Vitals.'
         },
         {
           title: 'Backend y Bases de Datos',
-          copy: 'Arquitecturas robustas con Node, Express, Python y Flask. Consumo de APIs con GraphQL y modelado de datos en SQL, Postgres y MongoDB.'
+          copy: 'Servicios y APIs resilientes con Node.js, Express y Python. Integraciones con GraphQL, validación estricta con Zod y modelado eficiente en PostgreSQL y MongoDB.'
         },
         {
-          title: 'Inteligencia Artificial 10x',
-          copy: 'Desarrollo potenciado por Claude 3.5, Gemini y OpenAI GPT-4. Creación de Agentes de IA, Prompt Engineering avanzado y automatizaciones brutales.'
+          title: 'Ingeniería de IA & Automatización',
+          copy: 'Integración avanzada de LLMs (Claude, Gemini, GPT-4), diseño de agentes autónomos con tool calling y pipelines de automatización de alto impacto.'
         }
       ]
     },
     projects: {
       sectionTitle: 'Proyectos',
-      headline: 'Mis mejores líneas de',
-      headlineAccent: 'Código',
+      headline: 'Líneas de código con',
+      headlineAccent: 'Propósito',
       refresh: 'Actualizar',
       github: 'GitHub',
-      error: 'GitHub se fue a tomar un café. Dale actualizar o revisa en un rato.',
-      empty: 'Los aliens abdujeron mis repositorios... Vuelve en un rato.',
+      error: 'No pudimos conectar con la API de GitHub. Intenta recargar en un momento.',
+      empty: 'No se encontraron repositorios en este momento. Vuelve a consultar pronto.',
       repo: 'Repositorio',
       stars: 'estrellas',
       updated: 'Actualizado',
-      noDescription: 'Este repo anda sin descripcion. Perdon por eso.',
-      viewCode: 'Ver codigo',
-      viewDemo: 'Probar'
+      noDescription: 'Repositorio en desarrollo continuo sin descripción pública aún.',
+      viewCode: 'Ver código',
+      viewDemo: 'Ver demo'
     },
     contact: {
       section: 'Contacto',
-      titleLead: 'Cuentame de tu proximo',
+      titleLead: 'Hablemos de tu próximo',
       titleAccent: 'proyecto',
-      subtitle: 'Tienes una idea rondando? Manda el brief sin introducciones largas. Respondo en menos de 24 horas y sin copy pegado de plantilla.',
-      badges: ['Remoto siempre', 'Respondo en 24h'],
-      availability: 'Abierto — respondo rapido',
+      subtitle: '¿Tienes una idea o reto técnico en mente? Envíame el brief de tu proyecto. Respondo en menos de 24 horas con una propuesta directa y enfocada.',
+      badges: ['Remoto Global', 'Respuesta < 24h'],
+      availability: 'Disponible para nuevos proyectos',
       form: {
         nameLabel: 'Nombre',
-        namePlaceholder: 'Como te llamas',
+        namePlaceholder: 'Tu nombre o empresa',
         emailLabel: 'Correo',
-        emailPlaceholder: 'tucorreo@dominio.com',
+        emailPlaceholder: 'tu@empresa.com',
         messageLabel: 'Mensaje',
-        messagePlaceholder: 'Cuentame la idea, el plazo y el vibe que buscas...',
+        messagePlaceholder: 'Cuéntame sobre los objetivos técnicos, alcance y plazos del proyecto...',
         submit: 'Enviar mensaje',
-        sendAnother: 'Enviar otro',
-        helper: 'Resend se encarga del envio. Llega siempre.'
+        sendAnother: 'Enviar otro mensaje',
+        helper: 'Entrega directa y segura vía Resend API.'
       },
       validation: {
-        required: 'Faltan campos por llenar',
-        email: 'Ese correo no se ve bien',
-        success: 'Mensaje enviado',
-        successDesc: 'Te escribo de vuelta pronto.',
-        error: 'Algo fallo al enviar',
-        fallback: 'Intenta de nuevo en un rato.'
+        required: 'Por favor completa todos los campos requeridos',
+        email: 'Por favor ingresa un correo electrónico válido',
+        success: 'Mensaje enviado exitosamente',
+        successDesc: 'Te responderé en menos de 24 horas.',
+        error: 'Ocurrió un error al enviar el mensaje',
+        fallback: 'Por favor intenta nuevamente en unos momentos.'
       }
     },
     education: {
-      sectionTitle: 'Cursos y obsesiones',
-      headline: 'Nunca dejo de aprender',
-      interact: 'Interactua',
-      hint: 'Tocalo para ver el detalle',
+      sectionTitle: 'Cursos y especializaciones',
+      headline: 'Formación continua & profundización',
+      interact: 'Interactúa',
+      hint: 'Haz clic para ver el detalle',
       summary: 'Resumen',
-      nodeSelection: 'Seleccion del nodo',
+      nodeSelection: 'Selección de nodo',
       coursesLabel: 'cursos',
       certificate: 'Certificado',
-      educationTitle: 'Educacion',
-      educationHeadline: 'Formacion principal',
+      educationTitle: 'Educación',
+      educationHeadline: 'Formación principal',
       learningPath: 'Ruta de',
       learningPathAccent: 'Aprendizaje',
       courses: [
         {
-          title: 'Universidad de Programacion - Python, Java y JavaScript',
+          title: 'Universidad de Programación - Python, Java y JavaScript',
           place: 'Udemy',
           period: '2023',
-          detail: 'Bases solidas de programacion multiparadigma, estructuras de datos y logica aplicada.'
+          detail: 'Bases sólidas de programación multiparadigma, estructuras de datos y lógica aplicada.'
         },
         {
-          title: 'Universidad HTML - Desde Cero hasta Experto',
+          title: 'Universidad HTML - Estructura Web Semántica & Accesibilidad',
           place: 'Udemy',
           period: '2023',
-          detail: 'Estructura web, etiquetas semanticas, accesibilidad y buenas practicas modernas.'
+          detail: 'Estructura web semántica, estándares de accesibilidad (a11y) y especificaciones HTML5 modernas.'
         },
         {
-          title: 'Universidad CSS - Desde Cero hasta Experto',
+          title: 'Universidad CSS - Maquetación Avanzada & Responsive Design',
           place: 'Udemy',
           period: '2023 - 2024',
-          detail: 'Maquetacion avanzada, flexbox, grid, animaciones y responsive sin dolor.'
+          detail: 'Maquetación avanzada, Flexbox, Grid, tipografía fluida y CSS orientado a rendimiento.'
         },
         {
-          title: 'De 0 a Programador: Aprende Python desde 0',
+          title: 'Ingeniería en Python & Automatización',
           place: 'Udemy',
           period: '2023 - 2024',
-          detail: 'Sintaxis, funciones, estructuras de datos, OOP basica y automatizacion.'
+          detail: 'Programación orientada a objetos, estructuras de datos y desarrollo de automatizaciones.'
         },
         {
-          title: 'Vue.js 3 - Composition API + Pinia + MEVN (10 Apps)',
+          title: 'Ecosistema Vue 3 - Composition API & Pinia',
           place: 'Udemy',
           period: '2026',
-          detail: 'Interfaces modernas, manejo de estado, APIs y el entorno MEVN a fondo.'
+          detail: 'Arquitectura reactiva de componentes, manejo de estado predecible e integración Full-Stack.'
         },
         {
-          title: 'Dart + Introduccion a Flutter',
+          title: 'Dart & Arquitectura Multiplataforma',
           place: 'Udemy',
           period: '2026',
-          detail: 'Fundamentos de apps moviles multiplataforma.'
+          detail: 'Fundamentos de desarrollo de software para aplicaciones móviles multiplataforma.'
         },
         {
-          title: 'Proyecto Aliado Latino - Desarrollador Full-Stack',
+          title: 'Proyecto Aliado Latino - Ingeniero Full-Stack',
           place: 'Proyecto Aliado Latino',
           period: '2026',
-          detail: 'Plataforma web con integracion a Google Drive API, autenticacion, manejo de archivos y dashboard empresarial.'
+          detail: 'Plataforma empresarial con integración a Google Drive API, autenticación RBAC y dashboard de gestión.'
         },
         {
           title: 'Anthropic AI Engineering',
           place: 'Anthropic Courses',
           period: '2026',
-          detail: 'Desarrollo avanzado de agentes de IA, prompt engineering y tool use con Claude.'
+          detail: 'Diseño avanzado de agentes de IA, arquitecturas con tool use y prompt engineering estructurado.'
         },
         {
-          title: 'Proyectos Personales Full-Stack',
-          place: 'Side projects',
+          title: 'Sistemas en Producción & Open-Source',
+          place: 'Arquitectura Independiente',
           period: '2024 - Presente',
-          detail: 'Cine al Parque (PWA), Drive 2.0 (archivos y API propia), Portafolio Pro (NotchUI + Nuxt 3 + GSAP).'
+          detail: 'Cine al Parque (PWA), Drive 2.0 (API y motor de archivos), Portafolio Pro (NotchUI + Nuxt 3 + GSAP).'
         }
       ],
       education: [
         {
-          title: 'Ingenieria de Sistemas (en curso)',
+          title: 'Ingeniería de Sistemas (en curso)',
           place: 'UCC - Universidad Cooperativa de Colombia, Colombia',
           period: '2025 - Presente',
           detail: 'Arquitectura de software, bases de datos, backend, redes y desarrollo web moderno.'
         },
         {
-          title: 'Intercambio Internacional - Ingeniero en Formacion',
-          place: 'UDEM - Universidad de Monterrey, Mexico',
+          title: 'Intercambio Internacional - Ingeniero en Formación',
+          place: 'UDEM - Universidad de Monterrey, México',
           period: '2023 (Segundo semestre)',
-          detail: 'Semestre con enfasis en proyectos, pensamiento critico e innovacion tecnologica.'
+          detail: 'Semestre con énfasis en proyectos, pensamiento crítico e innovación tecnológica.'
         },
         {
-          title: 'Tecnologia en Desarrollo de Software',
-          place: 'UNIMINUTO - Corporacion Universitaria Minuto de Dios',
+          title: 'Tecnología en Desarrollo de Software',
+          place: 'UNIMINUTO - Corporación Universitaria Minuto de Dios',
           period: '2022 - 2025',
-          detail: 'Desarrollo web, bases de datos, OOP, APIs, arquitectura y metodologias agiles.'
+          detail: 'Desarrollo web, bases de datos, OOP, APIs, arquitectura y metodologías ágiles.'
         },
         {
-          title: 'Fundamentos de Programacion - Modulo 1',
+          title: 'Fundamentos de Programación - Módulo 1',
           place: 'MINTIC, Gobierno de Colombia',
           period: '2021',
-          detail: 'Algoritmia inicial, logica, condicionales, ciclos y estructuras basicas.'
+          detail: 'Algoritmia inicial, lógica, condicionales, ciclos y estructuras básicas.'
         },
         {
-          title: 'Fundamentos de Programacion - Modulo 2',
+          title: 'Fundamentos de Programación - Módulo 2',
           place: 'MINTIC, Gobierno de Colombia',
           period: '2021',
-          detail: 'Programacion estructurada, funciones y resolucion de problemas computacionales.'
+          detail: 'Programación estructurada, funciones y resolución de problemas computacionales.'
+        }
+      ]
+    },
+    faq: {
+      sectionTitle: 'Preguntas frecuentes',
+      headline: {
+        lead: 'Dudas comunes,',
+        accent: 'respuestas claras',
+        tail: 'sin rodeos.'
+      },
+      subtitle: 'Todo lo que necesitas saber antes de arrancar tu próximo proyecto conmigo.',
+      badge: 'FAQ',
+      contactCta: {
+        text: '¿Tienes otra pregunta en mente?',
+        button: 'Hablemos directo'
+      },
+      items: [
+        {
+          question: '¿Quién es Juan Miguel Ruiz y cuál es tu especialidad?',
+          answer: 'Soy Ingeniero de Software Full-Stack radicado en Colombia. Me especializo en el ecosistema Vue 3 y Nuxt 3, TypeScript y arquitecturas web de alto rendimiento. Diseño y programo soluciones completas: desde interfaces fluidas y accesibles hasta arquitecturas backend escalables y optimizadas para SEO e inteligencia artificial.'
+        },
+        {
+          question: '¿Cuál es tu stack tecnológico principal?',
+          answer: 'En frontend domino Vue 3, Nuxt 3, TypeScript, React, Svelte, Angular y Tailwind CSS, complementados con Three.js / WebGL y motion fluido con Anime.js y GSAP. En backend construyo APIs robustas con Node.js, Express, Python y Flask, gestionando bases de datos SQL (PostgreSQL) y NoSQL (MongoDB), además de integración con modelos y agentes de IA (Claude, OpenAI).'
+        },
+        {
+          question: '¿Trabajas de forma remota con clientes internacionales?',
+          answer: 'Sí, 100% remoto desde Colombia. Me adapto con naturalidad a husos horarios de América Latina, Estados Unidos y Europa. Mantengo comunicación ágil, asíncrona o sincrónica según convenga, a través de Slack, Discord, Google Meet o correo electrónico.'
+        },
+        {
+          question: '¿Qué tipo de servicios y soluciones ofreces?',
+          answer: 'Desarrollo aplicaciones web a medida (SaaS, plataformas y dashboards), sitios web ultrarrápidos enfocados en conversión comercial, Progressive Web Apps (PWAs) instalables, auditorías de rendimiento y SEO técnico, e integraciones con Inteligencia Artificial y automatizaciones.'
+        },
+        {
+          question: '¿Cómo es el proceso de trabajo y cómo podemos contactar?',
+          answer: 'Directo y sin intermediarios. Me envías tu brief o requerimiento a través del formulario o mis redes sociales, alineamos objetivos y alcance, y te entrego una propuesta clara en menos de 24 horas. Trabajamos mediante entregas iterativas y continuas para validar avances semana a semana.'
+        },
+        {
+          question: '¿Cuánto tiempo toma desarrollar un proyecto?',
+          answer: 'El tiempo depende del alcance: una landing page o sitio comercial optimizado suele estar listo en 1 a 2 semanas. Aplicaciones web a medida o plataformas completas toman entre 3 y 6 semanas, siempre con cronogramas transparentes y despliegues continuos.'
         }
       ]
     }
@@ -249,39 +289,39 @@ export const messages = {
     seo: {
       locale: 'en_US',
       index: {
-        title: 'Juan Miguel Ruiz | Fast Website Creator & Angular Programmer | Colombia',
-        description: 'Need a fast website or an online store? I am a freelance programmer expert in Angular and Vue. I build modern, affordable, and blazing fast websites.',
-        keywords: 'create fast website, make my website, need a website, who can build a website, angular programmer, vue developer, websites for selling, online stores, fast loading websites, improve my website, hire website creator, affordable web design, Juan Miguel Ruiz, web creator',
-        ogTitle: 'Juan Miguel Ruiz | Fast Website Creator',
-        ogDescription: 'Need a website that loads instantly and sells? I help businesses build modern, lightning-fast sites and online stores.',
-        twitterTitle: 'Juan Miguel Ruiz | Fast Website Creator',
-        twitterDescription: 'Website and online store creator. Modern designs, fast sites, built to sell.'
+        title: 'Juan Miguel Ruiz | Full-Stack Software Engineer · Vue & Nuxt Specialist',
+        description: 'Juan Miguel Ruiz is a Full-Stack Software Engineer based in Colombia. Specializing in Vue 3, Nuxt 3, TypeScript, and high-performance web architectures for global companies.',
+        keywords: 'software engineer, full-stack developer, vue 3 specialist, nuxt 3 developer, typescript, frontend architect, remote software engineer, web applications, high-performance web, Juan Miguel Ruiz, juankio',
+        ogTitle: 'Juan Miguel Ruiz | Full-Stack Software Engineer · Vue & Nuxt Specialist',
+        ogDescription: 'Software engineering, scalable architectures, and fluid user interfaces built with Vue 3, Nuxt 3, and TypeScript.',
+        twitterTitle: 'Juan Miguel Ruiz | Full-Stack Software Engineer · Vue & Nuxt Specialist',
+        twitterDescription: 'Software engineering, scalable architectures, and fluid user interfaces built with Vue 3, Nuxt 3, and TypeScript.'
       },
       about: {
-        title: 'About me — Juan Miguel | The Programmer who builds your Web',
-        description: 'Meet Juan Miguel Ruiz. If you are looking for someone to build a fast-loading website or online store, I am your trusted Angular and Vue freelance programmer.',
-        keywords: 'who is Juan Miguel Ruiz, freelance developer biography, Colombia programmer, website creator, angular expert, vue expert, someone who knows how to make websites, professional programmer profile',
-        ogTitle: 'About Juan Miguel | Website Creator',
-        ogDescription: 'Learn about my journey helping businesses get fast websites and modern web applications.'
+        title: 'About me — Juan Miguel Ruiz | Software Engineer',
+        description: 'Learn about Juan Miguel Ruiz: Full-Stack Software Engineer specialized in Vue 3, Nuxt 3, and high-performance digital products for global teams.',
+        keywords: 'Juan Miguel Ruiz, software engineer biography, full-stack engineer, frontend architect, vue specialist, nuxt developer, typescript engineer',
+        ogTitle: 'About Juan Miguel Ruiz | Software Engineer',
+        ogDescription: 'Professional background, technical expertise, and modern stack of Juan Miguel Ruiz.'
       },
       projects: {
-        title: 'Projects — Website and Online Store Examples',
-        description: 'Check out my latest projects: fast loading websites, online stores, and web apps built for businesses. If you need a website, see my work here.',
-        keywords: 'website examples, web design portfolio, see created websites, online store examples, how a website looks like, custom software projects, web app examples, Juan Miguel Ruiz projects',
-        ogTitle: 'Website Portfolio | Juan Miguel Ruiz',
-        ogDescription: 'Explore the fast websites, stores, and systems I have built for different clients.'
+        title: 'Projects — Juan Miguel Ruiz | Software & Web Architectures',
+        description: 'Explore selected software projects, scalable web applications, and interactive platforms engineered with Vue 3, Nuxt 3, and TypeScript.',
+        keywords: 'software projects, web architecture portfolio, vue apps, nuxt projects, pwa portfolio, Juan Miguel Ruiz work',
+        ogTitle: 'Projects & Web Architecture | Juan Miguel Ruiz',
+        ogDescription: 'High-performance web apps, interactive platforms, and scalable digital systems.'
       },
       contact: {
-        title: 'Contact — How much does a website cost | Get a Quote',
-        description: 'Want to know how much a website or online store costs? Send me a message and we will quote your idea fast. Working with businesses worldwide.',
-        keywords: 'quote website, how much does a website cost, website price, hire website creator, find programmer for my business, online store cost, need a developer, contact freelance developer',
-        ogTitle: 'Get a Quote for Your Website | Juan Miguel Ruiz',
-        ogDescription: 'Message me to create your website or online store. Fast, direct-to-the-point quotes.'
+        title: 'Contact — Juan Miguel Ruiz | Engineering & Consulting',
+        description: 'Get in touch to discuss your next software project, product architecture, or engineering consultation. Working remotely with teams worldwide.',
+        keywords: 'hire software engineer, technical consulting, full-stack engineer contact, freelance software architect, Juan Miguel Ruiz contact',
+        ogTitle: 'Contact | Juan Miguel Ruiz',
+        ogDescription: 'Direct communication for technical architecture, software development, and digital products.'
       },
       schema: {
-        jobTitle: 'Full-Stack Web Developer',
-        description: 'Juan Miguel Ruiz is a freelance Full-Stack Web Developer based in Colombia, focused on designing and building high-performance web applications and custom solutions using Vue.js, Nuxt 3, React, and Angular.',
-        occupation: 'Web Developer'
+        jobTitle: 'Full-Stack Software Engineer',
+        description: 'Juan Miguel Ruiz is a freelance Full-Stack Software Engineer based in Colombia, specialized in designing and building high-performance web architectures with Vue 3, Nuxt 3, TypeScript, and modern backend systems.',
+        occupation: 'Software Engineer'
       }
     },
     nav: {
@@ -291,23 +331,23 @@ export const messages = {
       skipToContent: 'Skip to main content'
     },
     hero: {
-      availability: 'Open to new projects',
+      availability: 'Available for new projects',
       name: 'Juan Miguel Ruiz Supelano',
       tagline: 'Juan Miguel Ruiz Supelano',
       title: {
-        main: 'I build web stuff',
-        highlight1: "that's fast",
-        connector: 'and',
-        highlight2: "doesn't feel generic."
+        main: 'I build high-performance',
+        highlight1: 'web apps',
+        connector: 'with distinctive',
+        highlight2: 'craft.'
       },
-      subtitle: "Full-Stack Web Developer in Colombia specializing in Vue/Nuxt ecosystems. I build ultra-fast interfaces and user experiences that convert, bridging great design and technical performance.",
+      subtitle: 'Full-Stack Software Engineer specializing in Vue 3, Nuxt 3, and TypeScript. Crafting lightning-fast digital products and scalable web architectures.',
       rolePrefix: "I'm a",
-      rotatingWords: ['Frontend Developer', 'UI Designer', 'AI-Powered Dev', 'PWA Builder', 'Dev who actually replies'],
+      rotatingWords: ['Full-Stack Engineer', 'Vue & Nuxt Specialist', 'UI Systems Architect', 'AI Integrator', 'PWA Engineer'],
       ctas: { projects: 'View projects', contact: "Let's talk" },
       cards: [
-        { label: 'Stack', value: 'Vue - Nuxt - Tailwind' },
-        { label: 'Obsessions', value: 'Performance & a11y' },
-        { label: 'Status', value: 'Taking on projects' }
+        { label: 'Core Stack', value: 'Vue · Nuxt · TypeScript' },
+        { label: 'Focus', value: 'Performance & a11y' },
+        { label: 'Availability', value: 'Projects & Consulting' }
       ]
     },
     about: {
@@ -315,82 +355,82 @@ export const messages = {
       headline: {
         lead: 'Design and code,',
         accent: 'no middlemen,',
-        tail: 'no endless meetings.'
+        tail: 'no bureaucracy.'
       },
       intro:
-        "Juan Miguel Ruiz is a Full-Stack Web Developer based in Villavicencio, Colombia, specializing in high-performance applications with Vue.js and Nuxt. Focused on fluid user interfaces and AI optimization, he designs and codes complete solutions directly, without middlemen or endless meetings.",
-      chips: ['Vue & Nuxt', 'React & Svelte', 'Angular', 'GraphQL', 'SQL & Postgres', 'Claude & Gemini AI', 'Three.js / WebGL', 'Docker & AWS', 'Tailwind', 'Black coffee'],
-      availability: 'Open',
-      skillsTitle: 'Skills',
+        'Juan Miguel Ruiz is a Full-Stack Software Engineer based in Colombia, specialized in architecting high-performance web applications with Vue 3, Nuxt 3, and TypeScript. With a focus on fluid user interfaces, accessibility, and modern architectures, he manages the complete product lifecycle directly and transparently.',
+      chips: ['Vue & Nuxt', 'TypeScript', 'React & Svelte', 'Angular', 'GraphQL', 'SQL & Postgres', 'AI Agents & LLMs', 'Three.js / WebGL', 'Docker & AWS', 'Tailwind CSS'],
+      availability: 'Available',
+      skillsTitle: 'Skills & Architecture',
       summary: [
-        { label: 'Frontend', value: 'Vue · Nuxt · React · Svelte · Angular' },
-        { label: 'Backend & DB', value: 'Node · GraphQL · SQL · Postgres · Docker' },
-        { label: 'AI & Motion', value: 'Claude · Gemini · Three.js · GSAP' }
+        { label: 'Frontend', value: 'Vue 3 · Nuxt 3 · TypeScript · React · Angular' },
+        { label: 'Backend & DB', value: 'Node.js · GraphQL · PostgreSQL · MongoDB · Docker' },
+        { label: 'AI & Motion', value: 'Claude · Gemini · Three.js · Anime.js' }
       ],
       skills: [
         {
-          title: 'Omnipotent Frontend',
-          copy: 'Mastering Vue, Nuxt, React, Svelte, and Angular. Unbreakable Tailwind UI components. Buttery smooth WebGL and Three.js 3D experiences.'
+          title: 'Frontend Architecture & UI',
+          copy: 'Specialist in Vue 3, Nuxt 3, and TypeScript. Modular design systems with Tailwind CSS, predictable state management, and immersive 3D experiences with Three.js and WebGL.'
         },
         {
           title: 'Performance & Motion',
-          copy: 'Silky animations with GSAP and Anime.js without dropping frames. Lightning-fast PWAs and technical SEO that crushes competitors on Google.'
+          copy: 'Fluid 60fps animations with Anime.js and GSAP without dropping frames. Instant-load PWAs, extreme Core Web Vitals optimization, and robust technical SEO architecture.'
         },
         {
           title: 'Backend & Databases',
-          copy: 'Robust architectures with Node, Express, Python, and Flask. GraphQL API integrations and data modeling across SQL, Postgres, and MongoDB.'
+          copy: 'Resilient APIs with Node.js, Express, and Python. GraphQL integrations, strict type validation with Zod, and efficient data modeling across PostgreSQL and MongoDB.'
         },
         {
-          title: '10x AI Engineering',
-          copy: 'Development supercharged by Claude 3.5, Gemini, and OpenAI GPT-4. Building custom AI Agents, advanced Prompt Engineering, and brutal automations.'
+          title: 'AI Engineering & Automation',
+          copy: 'Advanced LLM integrations (Claude, Gemini, GPT-4), autonomous agent architecture with tool calling, and high-impact automation pipelines.'
         }
       ]
     },
     projects: {
       sectionTitle: 'Projects',
-      headline: 'My best lines of',
-      headlineAccent: 'Code',
+      headline: 'Lines of code with',
+      headlineAccent: 'Purpose',
       refresh: 'Refresh',
       github: 'GitHub',
-      error: 'GitHub went out for coffee. Hit refresh or come back in a bit.',
-      empty: 'Aliens abducted my repositories... Check back in a moment.',
+      error: 'Could not connect to the GitHub API. Please try again shortly.',
+      empty: 'No repositories found at the moment. Please check back soon.',
       repo: 'Repository',
       stars: 'stars',
       updated: 'Updated',
-      noDescription: 'This repo is missing a description. Sorry about that.',
+      noDescription: 'Active project repository currently in private iteration.',
       viewCode: 'View code',
-      viewDemo: 'Try it'
+      viewDemo: 'Live demo'
     },
     contact: {
       section: 'Contact',
-      titleLead: "Tell me about your next",
+      titleLead: 'Tell me about your next',
       titleAccent: 'project',
-      subtitle: "Got an idea cooking? Send over the brief without the long intro. I reply in under 24 hours, no copy-pasted templates.",
-      badges: ['Remote always', 'Reply within 24h'],
-      availability: 'Open — fast replies',
+      subtitle: 'Have a project or technical challenge in mind? Send over your brief. I reply in under 24 hours with a direct, actionable proposal.',
+      badges: ['Global Remote', 'Reply < 24h'],
+      availability: 'Available for new projects',
       form: {
         nameLabel: 'Name',
-        namePlaceholder: 'Your name',
+        namePlaceholder: 'Your name or company',
         emailLabel: 'Email',
-        emailPlaceholder: 'you@domain.com',
+        emailPlaceholder: 'you@company.com',
         messageLabel: 'Message',
-        messagePlaceholder: 'Tell me the idea, the timeline, and the vibe you want...',
+        messagePlaceholder: 'Tell me about the technical goals, scope, and timeline of your project...',
         submit: 'Send message',
         sendAnother: 'Send another',
-        helper: 'Resend handles delivery. It always arrives.'
+        helper: 'Direct and secure delivery powered by Resend API.'
       },
       validation: {
-        required: 'Some fields are empty',
-        email: "That email doesn't look right",
-        success: 'Message sent',
-        successDesc: "I'll get back to you soon.",
-        error: 'Something went wrong',
-        fallback: 'Try again in a moment.'
+        required: 'Please fill in all required fields',
+        email: "Please enter a valid email address",
+        success: 'Message sent successfully',
+        successDesc: "I will get back to you in less than 24 hours.",
+        error: 'An error occurred while sending your message',
+        fallback: 'Please try again in a moment.'
       }
     },
     education: {
-      sectionTitle: 'Courses & obsessions',
-      headline: 'Always learning',
+      sectionTitle: 'Courses & specializations',
+      headline: 'Continuous learning & deep dives',
       interact: 'Interactive',
       hint: 'Tap to see details',
       summary: 'Summary',
@@ -403,58 +443,58 @@ export const messages = {
       learningPathAccent: 'Path',
       courses: [
         {
-          title: 'Programming University - Python, Java & JavaScript',
+          title: 'Programming Foundations - Python, Java & JavaScript',
           place: 'Udemy',
           period: '2023',
-          detail: 'Solid foundations in multi-paradigm programming, data structures and applied logic.'
+          detail: 'Solid foundations in multi-paradigm programming, data structures, and applied logic.'
         },
         {
-          title: 'HTML University - From Zero to Expert',
+          title: 'Modern HTML & Semantic Web Architecture',
           place: 'Udemy',
           period: '2023',
-          detail: 'Web structure, semantic tags, accessibility and modern best practices.'
+          detail: 'Semantic web structure, accessibility standards (a11y), and modern HTML5 specifications.'
         },
         {
-          title: 'CSS University - From Zero to Expert',
+          title: 'Advanced CSS & Responsive Layout Systems',
           place: 'Udemy',
           period: '2023 - 2024',
-          detail: 'Advanced layout, flexbox, grid, animations and painless responsive design.'
+          detail: 'Advanced layout architecture, Flexbox, Grid, fluid typography, and performance-first CSS.'
         },
         {
-          title: 'From 0 to Programmer: Learn Python from Scratch',
+          title: 'Python Engineering & Automation',
           place: 'Udemy',
           period: '2023 - 2024',
-          detail: 'Syntax, functions, data structures, basic OOP and automation.'
+          detail: 'Object-oriented programming, data processing algorithms, and automated workflows.'
         },
         {
-          title: 'Vue.js 3 - Composition API + Pinia + MEVN (10 Apps)',
+          title: 'Vue 3 Ecosystem - Composition API & Pinia',
           place: 'Udemy',
           period: '2026',
-          detail: 'Modern interfaces, state management, APIs and the full MEVN environment.'
+          detail: 'Reactive state management, component architecture, and modern full-stack integrations.'
         },
         {
-          title: 'Dart + Introduction to Flutter',
+          title: 'Dart & Multi-Platform Architecture',
           place: 'Udemy',
           period: '2026',
-          detail: 'Cross-platform mobile application fundamentals.'
+          detail: 'Cross-platform application fundamentals and mobile software patterns.'
         },
         {
-          title: 'Aliado Latino Project - Full-Stack Developer',
+          title: 'Proyecto Aliado Latino - Full-Stack Engineer',
           place: 'Proyecto Aliado Latino',
           period: '2026',
-          detail: 'Web platform with Google Drive API integration, authentication, file management and business dashboard.'
+          detail: 'Enterprise platform with Google Drive API integration, RBAC authentication, and management dashboard.'
         },
         {
           title: 'Anthropic AI Engineering',
           place: 'Anthropic Courses',
           period: '2026',
-          detail: 'Advanced AI agent development, prompt engineering, and tool use with Claude.'
+          detail: 'Advanced AI agent architecture, tool-calling pipelines, and structured prompt engineering.'
         },
         {
-          title: 'Personal Full-Stack Projects',
-          place: 'Side projects',
+          title: 'Open-Source & Production Systems',
+          place: 'Independent Architecture',
           period: '2024 - Present',
-          detail: 'Cine al Parque (PWA), Drive 2.0 (files and custom API), Portfolio Pro (NotchUI + Nuxt 3 + GSAP).'
+          detail: 'Cine al Parque (PWA), Drive 2.0 (custom API engine), Portfolio Pro (NotchUI + Nuxt 3 + GSAP).'
         }
       ],
       education: [
@@ -487,6 +527,46 @@ export const messages = {
           place: 'MINTIC, Government of Colombia',
           period: '2021',
           detail: 'Structured programming, functions and computational problem solving.'
+        }
+      ]
+    },
+    faq: {
+      sectionTitle: 'Frequently Asked Questions',
+      headline: {
+        lead: 'Common questions,',
+        accent: 'clear answers',
+        tail: 'no fluff.'
+      },
+      subtitle: 'Everything you need to know before collaborating on your next software project.',
+      badge: 'FAQ',
+      contactCta: {
+        text: 'Have a different question?',
+        button: 'Message me directly'
+      },
+      items: [
+        {
+          question: 'Who is Juan Miguel Ruiz and what is your specialty?',
+          answer: 'I am a Full-Stack Software Engineer based in Colombia, specialized in the Vue 3 and Nuxt 3 ecosystem, TypeScript, and high-performance web architectures. I engineer end-to-end digital solutions: from fluid, accessible user interfaces to resilient backend APIs optimized for performance and AI workflows.'
+        },
+        {
+          question: 'What is your primary tech stack?',
+          answer: 'On the frontend, I specialize in Vue 3, Nuxt 3, TypeScript, React, and Tailwind CSS, paired with WebGL/Three.js and fluid motion via Anime.js and GSAP. On the backend, I build robust services with Node.js, Express, and Python, backed by PostgreSQL or MongoDB, along with autonomous AI agent integrations.'
+        },
+        {
+          question: 'Do you work remotely with international clients?',
+          answer: 'Yes, 100% remote from Colombia. I collaborate seamlessly across US, European, and Latin American time zones with clear async communication and agile sprint syncs.'
+        },
+        {
+          question: 'What services and digital solutions do you provide?',
+          answer: 'I engineer custom web applications (SaaS platforms, dashboards), high-performance digital products, installable Progressive Web Apps (PWAs), architectural & Core Web Vitals audits, and intelligent AI tool integrations.'
+        },
+        {
+          question: 'How does the workflow work and how do we get started?',
+          answer: 'Direct and transparent: send me your technical brief or project scope, we align on deliverables and architecture, and you receive a clear plan within 24 hours. We then build in weekly iterative cycles with continuous staging deployments.'
+        },
+        {
+          question: 'How long does a typical web project take?',
+          answer: 'Timelines depend on scope: focused landing pages or high-performance marketing apps are delivered in 1 to 2 weeks. Full-scale SaaS platforms or custom web applications typically span 3 to 6 weeks with continuous milestone releases.'
         }
       ]
     }

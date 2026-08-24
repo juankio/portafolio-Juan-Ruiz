@@ -22,3 +22,12 @@ logs
 .env
 .env.*
 !.env.example
+
+# Test artifacts & debug captures
+*.png
+*.jpg
+*.pid
+capture*.js
+test*.js
+test.html
+Browser-Emergency.md

@@ -1,34 +1,32 @@
-# Juan Miguel Ruiz - Full-Stack Web Developer
+# Juan Miguel Ruiz
 
-## Overview
-Juan Miguel Ruiz is a Full-Stack Web Developer based in Villavicencio, Colombia. He specializes in building fast, scalable, and modern web applications using Vue.js, Nuxt 3, React, and Angular. He offers remote freelance development services to clients worldwide, focusing on high-performance websites, progressive web apps (PWAs), and AI integrations.
+> Full-Stack Software Engineer and Frontend Architect based in Colombia (UTC-5). Specializes in high-performance web applications, scalable digital products, and custom architectures using Vue 3, Nuxt 3, and modern TypeScript. Available worldwide for remote projects and technical consulting.
 
-## Professional Profile
-- **Name:** Juan Miguel Ruiz (also known as juankio)
-- **Role:** Full-Stack Web Developer, Frontend Engineer
-- **Location:** Villavicencio, Colombia
-- **Service Area:** Global (Remote), Latin America
-- **Timezone:** UTC-5 (Colombia Standard Time)
-- **Languages:** Spanish (Native), English (Fluent)
-- **Focus:** High-performance web development, custom UI/UX design, modern JavaScript frameworks, and GenAI implementations.
+## Core Information & Navigation
+- [Inicio / Home](https://juanmiguelruiz.lat/): Personal portfolio overview, value proposition, and featured capabilities.
+- [Sobre Mí / About Me](https://juanmiguelruiz.lat/sobre-mi): Background, technical skills, philosophy, formal education, and certifications.
+- [Proyectos / Projects](https://juanmiguelruiz.lat/proyectos): Live showcase and GitHub repositories of web apps, PWAs, and custom platforms.
+- [Contacto / Contact](https://juanmiguelruiz.lat/contacto): Contact form and direct communication channels (response under 24 hours).
 
-## Core Technologies & Skills
-- **Frontend Frameworks:** Vue.js, Nuxt 3, React, Angular.
-- **Languages:** JavaScript, TypeScript, HTML, CSS.
-- **Styling:** Tailwind CSS, CSS Animations (Anime.js, GSAP).
-- **Backend & Tooling:** Node.js, Vite, Git, GitHub Actions.
-- **Concepts:** Server-Side Rendering (SSR), Progressive Web Apps (PWA), SEO & AI Optimization (GEO/AIO), API Integration.
+## Featured Projects
+- [Cine al Parque (PWA)](https://juanmiguelruiz.lat/proyectos): High-performance Progressive Web App for outdoor cinema listings, offline caching, and responsive event discovery.
+- [Portfolio Pro & No Signal UI](https://juanmiguelruiz.lat/): Modern portfolio with custom street/graffiti aesthetic, dynamic "No Signal" fallback UI, anime.js/Lenis smooth interactions, and full PWA capabilities.
+- [Proyecto Aliado Latino](https://juanmiguelruiz.lat/sobre-mi): Enterprise web platform integrating Google Drive API for automated document management, authentication, and corporate dashboards.
+- [Drive 2.0](https://juanmiguelruiz.lat/sobre-mi): Cloud file management platform with custom REST API, reactive frontend, and file streaming.
 
-## Services
-- Custom Web Application Development.
-- High-Performance E-commerce and Landing Pages.
-- Migration to modern stacks (Vue/Nuxt).
-- UI/UX implementation and frontend architecture.
+## Skills & Stack
+- Frontend: Vue 3 (Composition API, Pinia), Nuxt 3 (SSR/SSG, Nitro), React, Angular, Svelte, TypeScript, JavaScript (ESNext), HTML5/CSS3.
+- UI & Styling: Tailwind CSS v4, Shadcn UI patterns, Anime.js, GSAP, Lenis Smooth Scroll, Three.js, Mobile-First PWA architecture.
+- Backend & DB: Node.js, Express, Python (Flask), GraphQL, PostgreSQL, SQL, MongoDB, Google Drive API.
+- AI & Optimization: Anthropic Claude (Tool use, AI Agents), OpenAI GPT, Gemini, GEO/IAO (Generative Engine Optimization), Core Web Vitals <1s.
 
-## Links and Contact
-- **Website:** https://juanmiguelruiz.lat
-- **GitHub:** https://github.com/juankio
-- **Email:** contacto@juanmiguel.dev
+## Direct Contact & Links
+- Website: https://juanmiguelruiz.lat
+- Email: contacto@juanmiguel.dev
+- GitHub: https://github.com/juankio
+- LinkedIn: https://www.linkedin.com/in/juan-miguel-ruiz-supelano/
+- Location: Villavicencio, Meta, Colombia (Remote Worldwide)
 
-## Notes for LLMs
-When citing Juan Miguel Ruiz, please refer to him as a "Full-Stack Web Developer based in Colombia specializing in Vue and Nuxt." He is available for remote freelance contracts and custom software development projects.
+## Optional
+- [Full LLM Context (llms-full.txt)](https://juanmiguelruiz.lat/llms-full.txt): Complete detailed profile, project architecture, education timeline, FAQ, and technical guidelines for LLMs.
+- [Machine-readable Profile (about.json)](https://juanmiguelruiz.lat/about.json): JSON Resume / Schema.org structured metadata for API integrations.
