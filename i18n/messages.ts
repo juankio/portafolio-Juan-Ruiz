@@ -259,27 +259,27 @@ export const messages = {
       },
       items: [
         {
-          question: '¿Quién es Juan Miguel Ruiz y cuál es tu especialidad?',
+          question: '¿Quién soy y cuál es mi especialidad?',
           answer: 'Soy Ingeniero de Software Full-Stack radicado en Colombia. Me especializo en el ecosistema Vue 3 y Nuxt 3, TypeScript y arquitecturas web de alto rendimiento. Diseño y programo soluciones completas: desde interfaces fluidas y accesibles hasta arquitecturas backend escalables y optimizadas para SEO e inteligencia artificial.'
         },
         {
-          question: '¿Cuál es tu stack tecnológico principal?',
+          question: '¿Cuál es mi stack técnico principal?',
           answer: 'En frontend domino Vue 3, Nuxt 3, TypeScript, React, Svelte, Angular y Tailwind CSS, complementados con Three.js / WebGL y motion fluido con Anime.js y GSAP. En backend construyo APIs robustas con Node.js, Express, Python y Flask, gestionando bases de datos SQL (PostgreSQL) y NoSQL (MongoDB), además de integración con modelos y agentes de IA (Claude, OpenAI).'
         },
         {
-          question: '¿Trabajas de forma remota con clientes internacionales?',
+          question: '¿Trabajas 100% remoto a nivel global?',
           answer: 'Sí, 100% remoto desde Colombia. Me adapto con naturalidad a husos horarios de América Latina, Estados Unidos y Europa. Mantengo comunicación ágil, asíncrona o sincrónica según convenga, a través de Slack, Discord, Google Meet o correo electrónico.'
         },
         {
-          question: '¿Qué tipo de servicios y soluciones ofreces?',
+          question: '¿Qué servicios y productos desarrollo?',
           answer: 'Desarrollo aplicaciones web a medida (SaaS, plataformas y dashboards), sitios web ultrarrápidos enfocados en conversión comercial, Progressive Web Apps (PWAs) instalables, auditorías de rendimiento y SEO técnico, e integraciones con Inteligencia Artificial y automatizaciones.'
         },
         {
-          question: '¿Cómo es el proceso de trabajo y cómo podemos contactar?',
+          question: '¿Cómo es el proceso de trabajo y contacto?',
           answer: 'Directo y sin intermediarios. Me envías tu brief o requerimiento a través del formulario o mis redes sociales, alineamos objetivos y alcance, y te entrego una propuesta clara en menos de 24 horas. Trabajamos mediante entregas iterativas y continuas para validar avances semana a semana.'
         },
         {
-          question: '¿Cuánto tiempo toma desarrollar un proyecto?',
+          question: '¿Cuánto tiempo toma entregar un proyecto?',
           answer: 'El tiempo depende del alcance: una landing page o sitio comercial optimizado suele estar listo en 1 a 2 semanas. Aplicaciones web a medida o plataformas completas toman entre 3 y 6 semanas, siempre con cronogramas transparentes y despliegues continuos.'
         }
       ]
@@ -545,27 +545,27 @@ export const messages = {
       },
       items: [
         {
-          question: 'Who is Juan Miguel Ruiz and what is your specialty?',
+          question: 'Who am I and what is my specialty?',
           answer: 'I am a Full-Stack Software Engineer based in Colombia, specialized in the Vue 3 and Nuxt 3 ecosystem, TypeScript, and high-performance web architectures. I engineer end-to-end digital solutions: from fluid, accessible user interfaces to resilient backend APIs optimized for performance and AI workflows.'
         },
         {
-          question: 'What is your primary tech stack?',
+          question: 'What is my core tech stack?',
           answer: 'On the frontend, I specialize in Vue 3, Nuxt 3, TypeScript, React, and Tailwind CSS, paired with WebGL/Three.js and fluid motion via Anime.js and GSAP. On the backend, I build robust services with Node.js, Express, and Python, backed by PostgreSQL or MongoDB, along with autonomous AI agent integrations.'
         },
         {
-          question: 'Do you work remotely with international clients?',
+          question: 'Do you work 100% remotely worldwide?',
           answer: 'Yes, 100% remote from Colombia. I collaborate seamlessly across US, European, and Latin American time zones with clear async communication and agile sprint syncs.'
         },
         {
-          question: 'What services and digital solutions do you provide?',
+          question: 'What services and software do you build?',
           answer: 'I engineer custom web applications (SaaS platforms, dashboards), high-performance digital products, installable Progressive Web Apps (PWAs), architectural & Core Web Vitals audits, and intelligent AI tool integrations.'
         },
         {
-          question: 'How does the workflow work and how do we get started?',
+          question: 'How does the workflow and contact work?',
           answer: 'Direct and transparent: send me your technical brief or project scope, we align on deliverables and architecture, and you receive a clear plan within 24 hours. We then build in weekly iterative cycles with continuous staging deployments.'
         },
         {
-          question: 'How long does a typical web project take?',
+          question: 'How long does a project take to ship?',
           answer: 'Timelines depend on scope: focused landing pages or high-performance marketing apps are delivered in 1 to 2 weeks. Full-scale SaaS platforms or custom web applications typically span 3 to 6 weeks with continuous milestone releases.'
         }
       ]
