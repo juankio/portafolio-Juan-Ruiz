@@ -49,10 +49,10 @@ export const messages = {
       name: 'Juan Miguel Ruiz Supelano',
       tagline: 'Juan Miguel Ruiz Supelano',
       title: {
-        main: 'Construyo software web',
-        highlight1: 'ultrarrápido',
-        connector: 'y con carácter',
-        highlight2: 'propio.'
+        main: 'Tu proyecto web',
+        highlight1: 'en buenas manos,',
+        connector: 'con buen criterio y',
+        highlight2: 'sin complicaciones.'
       },
       subtitle: 'Ingeniería de software e interfaces fluidas con Vue 3, Nuxt 3 y TypeScript. Construyo productos digitales de alto rendimiento para startups y empresas globales desde Colombia.',
       rolePrefix: 'Soy',
@@ -335,10 +335,10 @@ export const messages = {
       name: 'Juan Miguel Ruiz Supelano',
       tagline: 'Juan Miguel Ruiz Supelano',
       title: {
-        main: 'I build high-performance',
-        highlight1: 'web apps',
-        connector: 'with distinctive',
-        highlight2: 'craft.'
+        main: 'Your web project',
+        highlight1: 'in good hands,',
+        connector: 'crafted well and',
+        highlight2: 'stress-free.'
       },
       subtitle: 'Full-Stack Software Engineer specializing in Vue 3, Nuxt 3, and TypeScript. Crafting lightning-fast digital products and scalable web architectures.',
       rolePrefix: "I'm a",
