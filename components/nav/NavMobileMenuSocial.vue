@@ -5,7 +5,7 @@ const isLight = inject('isLight', ref(false))
 
 const socialLinks = [
   { icon: 'i-ph-github-logo-fill', href: 'https://github.com/juankio', label: 'GitHub' },
-  { icon: 'i-ph-linkedin-logo-fill', href: 'https://www.linkedin.com/in/juan-miguel-ruiz-300037276/', label: 'LinkedIn' }
+  { icon: 'i-ph-linkedin-logo-fill', href: 'https://www.linkedin.com/in/juan-miguel-ruiz-supelano/', label: 'LinkedIn' }
 ]
 </script>
 

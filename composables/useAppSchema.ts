@@ -3,6 +3,8 @@ export interface PersonSchema {
   '@id': string
   name: string
   alternateName?: string[]
+  disambiguatingDescription?: string
+  identifier?: string
   url: string
   image?: string
   jobTitle?: string
@@ -250,7 +252,9 @@ export function getPersonSchema(siteUrl: string, t?: I18nTranslateFn): PersonSch
     '@type': 'Person',
     '@id': `${base}/#person`,
     name: 'Juan Miguel Ruiz Supelano',
-    alternateName: ['Juan Miguel Ruiz', 'juankio', 'Juanki'],
+    alternateName: ['Juan Miguel Ruiz', 'juankio', 'Juanki', 'Juan Ruiz'],
+    disambiguatingDescription: 'Desarrollador web Full-Stack e ingeniero de software colombiano radicado en Villavicencio, Colombia. Especializado en Vue.js, Nuxt 3 y arquitecturas web de alto rendimiento. Creador de juanmiguelruiz.lat (usuario GitHub: juankio), no confundir con autores homónimos académicos.',
+    identifier: 'https://github.com/juankio',
     url: base,
     image: `${base}/icons/pwa-512x512.png`,
     jobTitle: typeof jobTitle === 'string' ? jobTitle : 'Full-Stack Software Engineer',
@@ -310,7 +314,7 @@ export function getPersonSchema(siteUrl: string, t?: I18nTranslateFn): PersonSch
     ],
     sameAs: [
       'https://github.com/juankio',
-      'https://www.linkedin.com/in/juan-miguel-ruiz-300037276/',
+      'https://www.linkedin.com/in/juan-miguel-ruiz-supelano/',
       'https://twitter.com/juankiodev'
     ],
     alumniOf: [
@@ -320,11 +324,7 @@ export function getPersonSchema(siteUrl: string, t?: I18nTranslateFn): PersonSch
       },
       {
         '@type': 'CollegeOrUniversity',
-        name: 'Corporacion Universitaria Minuto de Dios'
-      },
-      {
-        '@type': 'CollegeOrUniversity',
-        name: 'Universidad de Monterrey'
+        name: 'Corporación Universitaria Minuto de Dios'
       }
     ]
   }

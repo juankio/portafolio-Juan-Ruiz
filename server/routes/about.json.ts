@@ -217,7 +217,7 @@ export default defineEventHandler((event): ApiResponse<ProfileData> => {
     ],
     social: {
       github: 'https://github.com/juankio',
-      linkedin: 'https://www.linkedin.com/in/juan-miguel-ruiz-300037276/',
+      linkedin: 'https://www.linkedin.com/in/juan-miguel-ruiz-supelano/',
       twitter: 'https://twitter.com/juankiodev'
     },
     contact: {
