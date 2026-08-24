@@ -1,9 +1,12 @@
-<script setup>
+<script setup lang="ts">
 import ProjectsSection from '~/components/projects/ProjectsSection.vue'
+import { useI18n } from '~/composables/useI18n'
+import { useAppSchema } from '~/composables/useAppSchema'
 
-const siteUrl = useRuntimeConfig().public.siteUrl
+const runtimeConfig = useRuntimeConfig()
+const siteUrl = (runtimeConfig.public.siteUrl as string) || 'https://juanmiguelruiz.lat'
 
-const { data, pending, error, refresh } = useLazyFetch('/api/github')
+const { data, pending, error, refresh } = useLazyFetch<any[]>('/api/github')
 
 const featuredProjects = computed(() => {
   if (!data.value) return []
@@ -11,6 +14,12 @@ const featuredProjects = computed(() => {
 })
 
 const { t } = useI18n()
+const {
+  getCollectionPageSchema,
+  getPersonSchema,
+  getBreadcrumbSchema,
+  createSchemaGraph
+} = useAppSchema()
 
 useSeoMeta({
   title: computed(() => t('seo.projects.title')),
@@ -29,21 +38,20 @@ useHead({
   script: [
     {
       type: 'application/ld+json',
-      children: computed(() => JSON.stringify({
-        '@context': 'https://schema.org',
-        '@type': 'CollectionPage',
-        name: t('seo.projects.title'),
-        description: t('seo.projects.description'),
-        url: `${siteUrl}/proyectos`,
-        about: {
-          '@type': 'Thing',
-          name: 'Portafolio de Proyectos de Desarrollo Web'
-        },
-        creator: {
-          '@type': 'Person',
-          name: 'Juan Miguel Ruiz Supelano'
-        }
-      }))
+      innerHTML: computed(() => JSON.stringify(
+        createSchemaGraph([
+          getCollectionPageSchema(siteUrl, {
+            name: (t('seo.projects.title') as string),
+            description: (t('seo.projects.description') as string),
+            path: '/proyectos'
+          }),
+          getPersonSchema(siteUrl, t),
+          getBreadcrumbSchema(siteUrl, [
+            { name: (t('nav.links.home') as string) || 'Inicio', path: '/' },
+            { name: (t('nav.links.projects') as string) || 'Proyectos', path: '/proyectos' }
+          ], '/proyectos')
+        ])
+      ))
     }
   ]
 })

@@ -1,9 +1,18 @@
-<script setup>
+<script setup lang="ts">
 import ContactSection from '~/components/contact/ContactSection.vue'
+import { useI18n } from '~/composables/useI18n'
+import { useAppSchema } from '~/composables/useAppSchema'
 
-const siteUrl = useRuntimeConfig().public.siteUrl
+const runtimeConfig = useRuntimeConfig()
+const siteUrl = (runtimeConfig.public.siteUrl as string) || 'https://juanmiguelruiz.lat'
 
 const { t } = useI18n()
+const {
+  getContactPageSchema,
+  getPersonSchema,
+  getBreadcrumbSchema,
+  createSchemaGraph
+} = useAppSchema()
 
 useSeoMeta({
   title: computed(() => t('seo.contact.title')),
@@ -22,19 +31,20 @@ useHead({
   script: [
     {
       type: 'application/ld+json',
-      children: computed(() => JSON.stringify({
-        '@context': 'https://schema.org',
-        '@type': 'ContactPage',
-        name: t('seo.contact.title'),
-        description: t('seo.contact.description'),
-        url: `${siteUrl}/contacto`,
-        mainEntity: {
-          '@type': 'Person',
-          name: 'Juan Miguel Ruiz Supelano',
-          jobTitle: t('seo.schema.jobTitle'),
-          url: `${siteUrl}`
-        }
-      }))
+      innerHTML: computed(() => JSON.stringify(
+        createSchemaGraph([
+          getContactPageSchema(siteUrl, {
+            name: (t('seo.contact.title') as string),
+            description: (t('seo.contact.description') as string),
+            path: '/contacto'
+          }),
+          getPersonSchema(siteUrl, t),
+          getBreadcrumbSchema(siteUrl, [
+            { name: (t('nav.links.home') as string) || 'Inicio', path: '/' },
+            { name: (t('nav.links.contact') as string) || 'Contacto', path: '/contacto' }
+          ], '/contacto')
+        ])
+      ))
     }
   ]
 })

@@ -8,7 +8,8 @@ const links = computed(() => [
   { label: t('nav.links.home'), href: '/', num: '01' },
   { label: t('nav.links.about'), href: '/sobre-mi', num: '02' },
   { label: t('nav.links.projects'), href: '/proyectos', num: '03' },
-  { label: t('nav.links.contact'), href: '/contacto', num: '04' }
+  { label: t('nav.links.articles'), href: '/articulos', num: '04' },
+  { label: t('nav.links.contact'), href: '/contacto', num: '05' }
 ])
 
 const isActive = (href) => {

@@ -12,6 +12,7 @@ const links = computed(() => [
   { label: t('nav.links.home'), href: '/' },
   { label: t('nav.links.about'), href: '/sobre-mi' },
   { label: t('nav.links.projects'), href: '/proyectos' },
+  { label: t('nav.links.articles'), href: '/articulos' },
   { label: t('nav.links.contact'), href: '/contacto' }
 ])
 

@@ -59,6 +59,19 @@ const profileSchema = z.object({
       status: z.string()
     })
   ),
+  articles: z.array(
+    z.object({
+      slug: z.string(),
+      title: z.string(),
+      titleEn: z.string(),
+      description: z.string(),
+      descriptionEn: z.string(),
+      url: z.string().url(),
+      datePublished: z.string(),
+      readTime: z.string(),
+      tags: z.array(z.string())
+    })
+  ),
   meta: z.object({
     version: z.string(),
     updatedAt: z.string(),
@@ -232,6 +245,52 @@ export default defineEventHandler((event): ApiResponse<ProfileData> => {
         degree: 'Tecnología en Desarrollo de Software',
         period: '2022 - 2025',
         status: 'Completado'
+      }
+    ],
+    articles: [
+      {
+        slug: 'optimizacion-nuxt-3-core-web-vitals',
+        title: 'Cómo optimizar Nuxt 3 y Tailwind para lograr 100/100 en Core Web Vitals',
+        titleEn: 'How to Optimize Nuxt 3 and Tailwind for a 100/100 Core Web Vitals Score',
+        description: 'Estrategias avanzadas de renderizado híbrido, optimización de fuentes sin FOUT, tree-shaking agresivo en Tailwind v4 y carga diferida de scripts para alcanzar puntuaciones perfectas en Lighthouse y PageSpeed.',
+        descriptionEn: 'Advanced strategies for hybrid rendering, zero-FOUT font optimization, aggressive Tailwind v4 tree-shaking, and deferred script loading to achieve perfect 100/100 Lighthouse and PageSpeed scores.',
+        url: 'https://juanmiguelruiz.lat/articulos/optimizacion-nuxt-3-core-web-vitals',
+        datePublished: '2026-08-15',
+        readTime: '7 min',
+        tags: ['Nuxt 3', 'Tailwind CSS', 'Web Vitals', 'Performance', 'SSR']
+      },
+      {
+        slug: 'animaciones-60fps-vue-animejs',
+        title: 'Animaciones a 60 FPS en interfaces Vue 3 con Anime.js sin sobrecargar el DOM',
+        titleEn: '60 FPS Animations in Vue 3 Interfaces with Anime.js Without DOM Thrashing',
+        description: 'Técnicas para orquestar micro-interacciones complejas y efectos cinéticos en el ecosistema Vue 3. Cómo evitar el layout thrashing, aprovechar transforms acelerados por GPU y coordinar timelines reactivos con lifecycle hooks.',
+        descriptionEn: 'Techniques for orchestrating complex micro-interactions and kinetic effects in the Vue 3 ecosystem. Avoid layout thrashing, leverage GPU composite layers, and sync reactive timelines with lifecycle hooks.',
+        url: 'https://juanmiguelruiz.lat/articulos/animaciones-60fps-vue-animejs',
+        datePublished: '2026-08-18',
+        readTime: '6 min',
+        tags: ['Vue 3', 'Anime.js', 'Motion UI', 'Performance', 'Animation']
+      },
+      {
+        slug: 'pwa-offline-nuxt-nitro-workbox',
+        title: 'Arquitectura PWA offline en producción con Nitro y Workbox',
+        titleEn: 'Production Offline PWA Architecture with Nuxt 3, Nitro, and Workbox',
+        description: 'Guía paso a paso para implementar Service Workers resilientes, cache-first para assets inmutables, stale-while-revalidate para APIs y fallback offline elegante con Vite PWA en Nuxt 3.',
+        descriptionEn: 'Step-by-step guide to deploying resilient Service Workers, cache-first for immutable assets, stale-while-revalidate for APIs, and elegant offline fallbacks with Vite PWA in Nuxt 3.',
+        url: 'https://juanmiguelruiz.lat/articulos/pwa-offline-nuxt-nitro-workbox',
+        datePublished: '2026-08-20',
+        readTime: '8 min',
+        tags: ['PWA', 'Nuxt 3', 'Workbox', 'Service Worker', 'Nitro']
+      },
+      {
+        slug: 'geo-iao-optimizacion-motores-ia',
+        title: 'Cómo estructurar tu web para motores de IA generativa (GEO/IAO) en 2026',
+        titleEn: 'How to Structure Your Website for Generative AI Search Engines (GEO/IAO) in 2026',
+        description: 'Más allá del SEO tradicional: cómo optimizar sitios web para ser citados y comprendidos por ChatGPT, Claude, Perplexity y Gemini usando llms.txt, JSON-LD estructurado y semántica modular.',
+        descriptionEn: 'Beyond legacy SEO: how to optimize websites for citations and understanding across ChatGPT, Claude, Perplexity, and Gemini using llms.txt, structured JSON-LD graphs, and modular semantics.',
+        url: 'https://juanmiguelruiz.lat/articulos/geo-iao-optimizacion-motores-ia',
+        datePublished: '2026-08-22',
+        readTime: '9 min',
+        tags: ['GEO / IAO', 'AI SEO', 'Schema.org', 'llms.txt', 'AI Engines']
       }
     ],
     meta: {

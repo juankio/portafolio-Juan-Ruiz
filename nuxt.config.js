@@ -35,6 +35,56 @@ export default defineNuxtConfig({
       }
     ]
   },
+  routeRules: {
+    '/**': {
+      headers: {
+        'X-Content-Type-Options': 'nosniff',
+        'X-Frame-Options': 'SAMEORIGIN',
+        'X-XSS-Protection': '1; mode=block',
+        'Referrer-Policy': 'strict-origin-when-cross-origin',
+        'Permissions-Policy': 'camera=(), microphone=(), geolocation=(self)',
+        'X-Robots-Tag': 'all, max-image-preview:large, max-snippet:-1, max-video-preview:-1'
+      }
+    },
+    '/api/**': {
+      cors: true,
+      headers: {
+        'Cache-Control': 'no-cache, no-store, must-revalidate'
+      }
+    },
+    '/about.json': {
+      cors: true,
+      headers: {
+        'Content-Type': 'application/json; charset=utf-8',
+        'Cache-Control': 'public, max-age=3600, s-maxage=86400, stale-while-revalidate=86400',
+        'X-Robots-Tag': 'all, max-image-preview:large, max-snippet:-1'
+      }
+    },
+    '/llms.txt': {
+      headers: {
+        'Content-Type': 'text/plain; charset=utf-8',
+        'Cache-Control': 'public, max-age=86400, s-maxage=604800',
+        'X-Robots-Tag': 'all, max-snippet:-1'
+      }
+    },
+    '/llms-full.txt': {
+      headers: {
+        'Content-Type': 'text/plain; charset=utf-8',
+        'Cache-Control': 'public, max-age=86400, s-maxage=604800',
+        'X-Robots-Tag': 'all, max-snippet:-1'
+      }
+    },
+    '/sitemap.xml': {
+      headers: {
+        'X-Robots-Tag': 'all, max-snippet:-1'
+      }
+    },
+    '/robots.txt': {
+      headers: {
+        'X-Robots-Tag': 'all, max-snippet:-1'
+      }
+    }
+  },
   site: {
     url: 'https://juanmiguelruiz.lat',
     name: 'Juan Miguel Ruiz | Desarrollador Web'
@@ -151,6 +201,11 @@ export default defineNuxtConfig({
         '/',
         '/sobre-mi',
         '/proyectos',
+        '/articulos',
+        '/articulos/optimizacion-nuxt-3-core-web-vitals',
+        '/articulos/animaciones-60fps-vue-animejs',
+        '/articulos/pwa-offline-nuxt-nitro-workbox',
+        '/articulos/geo-iao-optimizacion-motores-ia',
         '/contacto',
         '/llms.txt',
         '/llms-full.txt',

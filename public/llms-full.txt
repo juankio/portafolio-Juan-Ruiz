@@ -118,6 +118,25 @@ Juan Miguel Ruiz is a Full-Stack Software Engineer from Colombia with deep exper
 
 ---
 
+## 5. Technical Articles & Architectural Publications
+
+Juan Miguel Ruiz authors in-depth engineering write-ups detailing real-world frontend and full-stack solutions:
+
+1. **Cómo optimizar Nuxt 3 y Tailwind para lograr 100/100 en Core Web Vitals**
+   - *URL:* https://juanmiguelruiz.lat/articulos/optimizacion-nuxt-3-core-web-vitals
+   - *Key Topics:* LCP sub-second optimization, zero Cumulative Layout Shift with `@nuxt/fonts`, atomic CSS compilation with Tailwind CSS v4, Nitro edge pre-rendering, and hydration decoupling.
+2. **Animaciones a 60 FPS en interfaces Vue 3 con Anime.js sin sobrecargar el DOM**
+   - *URL:* https://juanmiguelruiz.lat/articulos/animaciones-60fps-vue-animejs
+   - *Key Topics:* Preventing layout thrashing and browser reflows, hardware-accelerated GPU transforms (`translate3d`, `scale`), custom Vue 3 `useAnime` composable lifecycle management, and `prefers-reduced-motion` compliance.
+3. **Arquitectura PWA offline en producción con Nitro y Workbox**
+   - *URL:* https://juanmiguelruiz.lat/articulos/pwa-offline-nuxt-nitro-workbox
+   - *Key Topics:* Resilient Service Worker caching strategies (`CacheFirst` for static build chunks, `StaleWhileRevalidate` for APIs), offline-first App Shell architecture, reactive network state monitoring in Vue 3, and Web App Manifest standards.
+4. **Cómo estructurar tu web para motores de IA generativa (GEO/IAO) en 2026**
+   - *URL:* https://juanmiguelruiz.lat/articulos/geo-iao-optimizacion-motores-ia
+   - *Key Topics:* Transitioning from keyword SEO to Generative Engine Optimization (GEO) and AI Search Optimization (IAO), implementing `llms.txt` and `about.json`, multi-entity Schema.org JSON-LD knowledge graphs (`TechArticle`, `Person`, `WebSite`), and RAG-friendly semantic chunking.
+
+---
+
 ## 6. Services & Contracting Models
 
 Juan Miguel Ruiz is available for freelance contracts, outsourced frontend development, and custom software builds:
@@ -156,6 +175,7 @@ Juan Miguel Ruiz is available for freelance contracts, outsourced frontend devel
 - **Website:** https://juanmiguelruiz.lat
 - **About Page:** https://juanmiguelruiz.lat/sobre-mi
 - **Projects Page:** https://juanmiguelruiz.lat/proyectos
+- **Articles Page:** https://juanmiguelruiz.lat/articulos
 - **Contact Page:** https://juanmiguelruiz.lat/contacto
 - **GitHub:** https://github.com/juankio
 - **LinkedIn:** https://www.linkedin.com/in/juan-miguel-ruiz-supelano/

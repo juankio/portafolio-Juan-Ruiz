@@ -1,10 +1,19 @@
-<script setup>
+<script setup lang="ts">
 import AboutSection from '~/components/about/AboutSection.vue'
 import EducationSection from '~/components/education/EducationSection.vue'
+import { useI18n } from '~/composables/useI18n'
+import { useAppSchema } from '~/composables/useAppSchema'
 
 const { t } = useI18n()
+const runtimeConfig = useRuntimeConfig()
+const siteUrl = (runtimeConfig.public.siteUrl as string) || 'https://juanmiguelruiz.lat'
 
-const siteUrl = useRuntimeConfig().public.siteUrl
+const {
+  getPersonSchema,
+  getProfilePageSchema,
+  getBreadcrumbSchema,
+  createSchemaGraph
+} = useAppSchema()
 
 useSeoMeta({
   title: computed(() => t('seo.about.title')),
@@ -23,35 +32,20 @@ useHead({
   script: [
     {
       type: 'application/ld+json',
-      children: computed(() => JSON.stringify({
-        '@context': 'https://schema.org',
-        '@type': 'ProfilePage',
-        dateModified: new Date().toISOString(),
-        mainEntity: {
-          '@type': 'Person',
-          name: 'Juan Miguel Ruiz Supelano',
-          alternateName: 'juankio',
-          jobTitle: t('seo.schema.jobTitle'),
-          description: t('seo.schema.description'),
-          url: `${siteUrl}/sobre-mi`,
-          image: `${siteUrl}/icons/pwa-512x512.png`,
-          sameAs: [
-            'https://github.com/juankio',
-            'https://www.linkedin.com/in/juan-miguel-ruiz-supelano/'
-          ],
-          knowsAbout: ['Vue.js', 'Nuxt 3', 'Angular', 'React', 'Node.js', 'TypeScript', 'Tailwind CSS', 'AI Agents'],
-          alumniOf: [
-            {
-              '@type': 'CollegeOrUniversity',
-              name: 'Universidad Cooperativa de Colombia'
-            },
-            {
-              '@type': 'CollegeOrUniversity',
-              name: 'Corporacion Universitaria Minuto de Dios'
-            }
-          ]
-        }
-      }))
+      innerHTML: computed(() => JSON.stringify(
+        createSchemaGraph([
+          getProfilePageSchema(siteUrl, {
+            name: t('seo.about.title'),
+            description: t('seo.about.description'),
+            path: '/sobre-mi'
+          }),
+          getPersonSchema(siteUrl, t),
+          getBreadcrumbSchema(siteUrl, [
+            { name: (t('nav.links.home') as string) || 'Inicio', path: '/' },
+            { name: (t('nav.links.about') as string) || 'Sobre mí', path: '/sobre-mi' }
+          ], '/sobre-mi')
+        ])
+      ))
     }
   ]
 })

@@ -6,7 +6,14 @@
 - [Inicio / Home](https://juanmiguelruiz.lat/): Personal portfolio overview, value proposition, and featured capabilities.
 - [Sobre Mí / About Me](https://juanmiguelruiz.lat/sobre-mi): Background, technical skills, philosophy, formal education, and certifications.
 - [Proyectos / Projects](https://juanmiguelruiz.lat/proyectos): Live showcase and GitHub repositories of web apps, PWAs, and custom platforms.
+- [Artículos / Technical Articles](https://juanmiguelruiz.lat/articulos): Deep-dive guides on Nuxt 3, Core Web Vitals, 60fps Anime.js motion, offline PWAs, and GEO/IAO.
 - [Contacto / Contact](https://juanmiguelruiz.lat/contacto): Contact form and direct communication channels (response under 24 hours).
+
+## Technical Articles & Deep Dives
+- [Optimización Nuxt 3 & Core Web Vitals](https://juanmiguelruiz.lat/articulos/optimizacion-nuxt-3-core-web-vitals): Advanced guide to scoring 100/100 on Core Web Vitals (LCP, INP, CLS) using Nuxt 3, Tailwind v4, and Nitro.
+- [Animaciones a 60 FPS con Vue 3 y Anime.js](https://juanmiguelruiz.lat/articulos/animaciones-60fps-vue-animejs): Techniques for GPU-accelerated motion, layout thrashing prevention, and reactive composables.
+- [Arquitectura PWA Offline con Nitro y Workbox](https://juanmiguelruiz.lat/articulos/pwa-offline-nuxt-nitro-workbox): Production-ready Service Workers, CacheFirst runtime caching, and offline-first App Shell in Nuxt 3.
+- [Optimización para Motores de IA (GEO/IAO) en 2026](https://juanmiguelruiz.lat/articulos/geo-iao-optimizacion-motores-ia): How to structure modern websites for ChatGPT, Claude, Perplexity, and Gemini using llms.txt and Schema.org graphs.
 
 ## Featured Projects
 - [Cine al Parque (PWA)](https://juanmiguelruiz.lat/proyectos): High-performance Progressive Web App for outdoor cinema listings, offline caching, and responsive event discovery.

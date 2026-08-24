@@ -25,6 +25,13 @@ export const messages = {
         ogTitle: 'Portafolio de Software & Proyectos | Juan Miguel Ruiz',
         ogDescription: 'Plataformas web, aplicaciones interactivas y arquitecturas de alto rendimiento.'
       },
+      articles: {
+        title: 'Artículos Técnicos — Juan Miguel Ruiz | Arquitectura Web & Rendimiento',
+        description: 'Artículos técnicos en profundidad sobre Vue 3, Nuxt 3, Core Web Vitals, PWAs offline, arquitecturas con IA y optimización GEO/IAO.',
+        keywords: 'articulos tecnicos, nuxt 3 tutorial, vue 3 rendimiento, core web vitals 100, pwa offline, geo iao ai seo, juan miguel ruiz blog',
+        ogTitle: 'Artículos Técnicos & Arquitectura Web | Juan Miguel Ruiz',
+        ogDescription: 'Guías y deep-dives de arquitectura de software, rendimiento y tecnologías web modernas.'
+      },
       contact: {
         title: 'Contacto — Juan Miguel Ruiz | Consultoría & Desarrollo',
         description: 'Conversemos sobre tu próximo producto digital o arquitectura de software. Disponible para consultoría y desarrollo de proyectos de alto impacto a nivel global.',
@@ -39,7 +46,7 @@ export const messages = {
       }
     },
     nav: {
-      links: { home: 'Inicio', about: 'Sobre mí', projects: 'Proyectos', contact: 'Contacto' },
+      links: { home: 'Inicio', about: 'Sobre mí', projects: 'Proyectos', articles: 'Artículos', contact: 'Contacto' },
       ctaProjects: 'Ver proyectos',
       themeToggle: 'Cambiar modo',
       skipToContent: 'Saltar al contenido principal'
@@ -283,6 +290,32 @@ export const messages = {
           answer: 'El tiempo depende del alcance: una landing page o sitio comercial optimizado suele estar listo en 1 a 2 semanas. Aplicaciones web a medida o plataformas completas toman entre 3 y 6 semanas, siempre con cronogramas transparentes y despliegues continuos.'
         }
       ]
+    },
+    articles: {
+      sectionTitle: 'Artículos',
+      headline: 'Arquitectura & Deep Dives',
+      headlineAccent: 'Técnicos',
+      subtitle: 'Guías exhaustivas, patrones de diseño y aprendizajes de producción sobre Vue 3, Nuxt 3, rendimiento web, PWAs y optimización para motores de IA.',
+      searchPlaceholder: 'Buscar artículos por título, concepto o tecnología...',
+      allTags: 'Todos',
+      readArticle: 'Leer artículo',
+      readTime: 'min de lectura',
+      publishedOn: 'Publicado el',
+      updatedOn: 'Actualizado el',
+      backToArticles: 'Volver a artículos',
+      authorLabel: 'Escrito por',
+      authorName: 'Juan Miguel Ruiz Supelano',
+      authorRole: 'Full-Stack Software Engineer & Frontend Architect',
+      originalAuthor: 'Autor original · Sindicación y cita permitida con atribución canónica',
+      authorBioTitle: 'Sobre el autor',
+      authorBioText: 'Ingeniero de Software Full-Stack radicado en Colombia. Especialista en Nuxt 3, Vue 3, TypeScript y arquitecturas web de alto rendimiento.',
+      contactCta: 'Trabajemos juntos',
+      aboutCta: 'Conoce mi perfil',
+      copyCode: 'Copiar código',
+      copiedCode: 'Copiado',
+      emptySearch: 'No se encontraron artículos con el filtro actual.',
+      clearFilters: 'Limpiar filtros',
+      shareArticle: 'Compartir artículo'
     }
   },
   en: {
@@ -311,6 +344,13 @@ export const messages = {
         ogTitle: 'Projects & Web Architecture | Juan Miguel Ruiz',
         ogDescription: 'High-performance web apps, interactive platforms, and scalable digital systems.'
       },
+      articles: {
+        title: 'Technical Articles — Juan Miguel Ruiz | Web Architecture & Performance',
+        description: 'In-depth technical write-ups on Vue 3, Nuxt 3, Core Web Vitals, offline PWAs, AI architectures, and GEO/IAO optimization.',
+        keywords: 'technical articles, nuxt 3 optimization, vue 3 performance, core web vitals, pwa offline, geo iao ai seo, Juan Miguel Ruiz engineering',
+        ogTitle: 'Technical Articles & Web Architecture | Juan Miguel Ruiz',
+        ogDescription: 'Deep dives on software architecture, extreme web performance, and modern frontend engineering.'
+      },
       contact: {
         title: 'Contact — Juan Miguel Ruiz | Engineering & Consulting',
         description: 'Get in touch to discuss your next software project, product architecture, or engineering consultation. Working remotely with teams worldwide.',
@@ -325,7 +365,7 @@ export const messages = {
       }
     },
     nav: {
-      links: { home: 'Home', about: 'About', projects: 'Projects', contact: 'Contact' },
+      links: { home: 'Home', about: 'About', projects: 'Projects', articles: 'Articles', contact: 'Contact' },
       ctaProjects: 'View projects',
       themeToggle: 'Toggle theme',
       skipToContent: 'Skip to main content'
@@ -569,6 +609,32 @@ export const messages = {
           answer: 'Timelines depend on scope: focused landing pages or high-performance marketing apps are delivered in 1 to 2 weeks. Full-scale SaaS platforms or custom web applications typically span 3 to 6 weeks with continuous milestone releases.'
         }
       ]
+    },
+    articles: {
+      sectionTitle: 'Articles',
+      headline: 'Architecture & Technical',
+      headlineAccent: 'Deep Dives',
+      subtitle: 'In-depth engineering guides, design patterns, and production lessons on Vue 3, Nuxt 3, web performance, PWAs, and AI search optimization.',
+      searchPlaceholder: 'Search articles by title, concept, or tech...',
+      allTags: 'All',
+      readArticle: 'Read article',
+      readTime: 'min read',
+      publishedOn: 'Published on',
+      updatedOn: 'Updated on',
+      backToArticles: 'Back to articles',
+      authorLabel: 'Written by',
+      authorName: 'Juan Miguel Ruiz Supelano',
+      authorRole: 'Full-Stack Software Engineer & Frontend Architect',
+      originalAuthor: 'Original author · Syndication allowed with canonical attribution',
+      authorBioTitle: 'About the author',
+      authorBioText: 'Full-Stack Software Engineer based in Colombia. Specialized in Nuxt 3, Vue 3, TypeScript, and high-performance web systems.',
+      contactCta: "Let's work together",
+      aboutCta: 'View my profile',
+      copyCode: 'Copy code',
+      copiedCode: 'Copied',
+      emptySearch: 'No articles found matching your criteria.',
+      clearFilters: 'Reset filters',
+      shareArticle: 'Share article'
     }
   }
 }
