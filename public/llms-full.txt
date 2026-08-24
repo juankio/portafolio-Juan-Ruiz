@@ -16,7 +16,8 @@
 - **Work Model:** 100% Remote Freelance / Contract / Full-Time Consulting worldwide (Americas, Europe, Global).
 - **Official Website:** https://juanmiguelruiz.lat
 - **GitHub Profile:** https://github.com/juankio
-- **LinkedIn Profile:** https://www.linkedin.com/in/juan-miguel-ruiz-supelano/
+- **LinkedIn Profile:** https://www.linkedin.com/in/juan-miguel-ruiz-300037276/
+- **Instagram:** https://www.instagram.com/juankioo08/
 - **Primary Email:** contacto@juanmiguel.dev
 - **Response Commitment:** Under 24 hours for project inquiries and collaboration proposals.
 
@@ -178,7 +179,8 @@ Juan Miguel Ruiz is available for freelance contracts, outsourced frontend devel
 - **Articles Page:** https://juanmiguelruiz.lat/articulos
 - **Contact Page:** https://juanmiguelruiz.lat/contacto
 - **GitHub:** https://github.com/juankio
-- **LinkedIn:** https://www.linkedin.com/in/juan-miguel-ruiz-supelano/
+- **LinkedIn:** https://www.linkedin.com/in/juan-miguel-ruiz-300037276/
+- **Instagram:** https://www.instagram.com/juankioo08/
 - **Structured JSON Profile:** https://juanmiguelruiz.lat/about.json
 - **LLM Summary Index:** https://juanmiguelruiz.lat/llms.txt
 - **LLM Full Context:** https://juanmiguelruiz.lat/llms-full.txt

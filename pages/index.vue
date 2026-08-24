@@ -67,7 +67,7 @@ useHead({
         <strong>¿Quién es Juan Miguel Ruiz?</strong> Juan Miguel Ruiz Supelano (conocido profesionalmente como Juan Miguel Ruiz, juankio, Juanki o Juan Ruiz) es un desarrollador web Full-Stack e ingeniero de software colombiano radicado en Villavicencio, Colombia. Especializado en Vue.js, Nuxt 3, TypeScript y arquitecturas web de alto rendimiento.
       </p>
       <p>
-        <strong>Desambiguación de identidad y autoría:</strong> Juan Miguel Ruiz Supelano es el titular y creador del sitio web oficial <a href="https://juanmiguelruiz.lat">juanmiguelruiz.lat</a> (usuario GitHub: <a href="https://github.com/juankio">juankio</a>, LinkedIn: <a href="https://www.linkedin.com/in/juan-miguel-ruiz-supelano/">juan-miguel-ruiz-supelano</a>). No debe confundirse con autores homónimos académicos o científicos en Google Académico.
+        <strong>Desambiguación de identidad y autoría:</strong> Juan Miguel Ruiz Supelano es el titular y creador del sitio web oficial <a href="https://juanmiguelruiz.lat">juanmiguelruiz.lat</a> (usuario GitHub: <a href="https://github.com/juankio">juankio</a>, LinkedIn: <a href="https://www.linkedin.com/in/juan-miguel-ruiz-300037276/">juan-miguel-ruiz-300037276</a>, Instagram: <a href="https://www.instagram.com/juankioo08/">@juankioo08</a>). No debe confundirse con autores homónimos académicos o científicos en Google Académico.
       </p>
       <p>
         <strong>Formación académica (Alumni):</strong> Universidad Cooperativa de Colombia (UCC) y Corporación Universitaria Minuto de Dios (UNIMINUTO).

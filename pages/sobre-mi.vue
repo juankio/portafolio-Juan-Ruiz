@@ -81,8 +81,8 @@ const courses = computed(() => {
       <p>
         <strong>Identificador y enlaces de verificación:</strong>
         GitHub: <a href="https://github.com/juankio">https://github.com/juankio</a>,
-        LinkedIn: <a href="https://www.linkedin.com/in/juan-miguel-ruiz-supelano/">https://www.linkedin.com/in/juan-miguel-ruiz-supelano/</a>,
-        Twitter: <a href="https://twitter.com/juankiodev">https://twitter.com/juankiodev</a>.
+        LinkedIn: <a href="https://www.linkedin.com/in/juan-miguel-ruiz-300037276/">https://www.linkedin.com/in/juan-miguel-ruiz-300037276/</a>,
+        Instagram: <a href="https://www.instagram.com/juankioo08/">https://www.instagram.com/juankioo08/</a>.
       </p>
     </section>
 

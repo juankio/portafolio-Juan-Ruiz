@@ -314,8 +314,8 @@ export function getPersonSchema(siteUrl: string, t?: I18nTranslateFn): PersonSch
     ],
     sameAs: [
       'https://github.com/juankio',
-      'https://www.linkedin.com/in/juan-miguel-ruiz-supelano/',
-      'https://twitter.com/juankiodev'
+      'https://www.linkedin.com/in/juan-miguel-ruiz-300037276/',
+      'https://www.instagram.com/juankioo08/'
     ],
     alumniOf: [
       {

@@ -42,7 +42,7 @@ const profileSchema = z.object({
   social: z.object({
     github: z.string().url(),
     linkedin: z.string().url(),
-    twitter: z.string().url()
+    instagram: z.string().url()
   }),
   contact: z.object({
     email: z.string().email(),
@@ -217,8 +217,8 @@ export default defineEventHandler((event): ApiResponse<ProfileData> => {
     ],
     social: {
       github: 'https://github.com/juankio',
-      linkedin: 'https://www.linkedin.com/in/juan-miguel-ruiz-supelano/',
-      twitter: 'https://twitter.com/juankiodev'
+      linkedin: 'https://www.linkedin.com/in/juan-miguel-ruiz-300037276/',
+      instagram: 'https://www.instagram.com/juankioo08/'
     },
     contact: {
       email: 'contacto@juanmiguel.dev',
