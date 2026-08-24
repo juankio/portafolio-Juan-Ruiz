@@ -96,19 +96,19 @@ const tagAccent = computed(() => {
 }
 .faq-card:hover .faq-divider { border-color: var(--tag-accent, var(--color-accent)); opacity: 0.6; }
 .faq-question {
-  font-family: 'Inter', system-ui, -apple-system, sans-serif !important;
   font-size: 0.95rem;
   font-weight: 700;
   line-height: 1.35;
-  letter-spacing: normal !important;
   color: var(--color-text-primary);
   padding-right: 2.25rem;
+  transition: color 0.2s ease;
+}
+.faq-card:hover .faq-question {
+  color: var(--tag-accent, var(--color-accent));
 }
 .faq-answer {
-  font-family: 'Inter', system-ui, -apple-system, sans-serif !important;
-  font-size: 0.8125rem;
+  font-size: 0.825rem;
   line-height: 1.55;
-  letter-spacing: normal !important;
   color: var(--color-text-secondary);
 }
 </style>

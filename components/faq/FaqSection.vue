@@ -97,9 +97,4 @@ useScrollAnimation('.faq-animate-trigger', {
 </template>
 
 <style scoped>
-.faq-desc,
-.faq-contact-text {
-  font-family: 'Inter', system-ui, -apple-system, sans-serif !important;
-  letter-spacing: normal !important;
-}
 </style>

@@ -75,15 +75,16 @@ defineEmits<{ click: [MouseEvent] }>()
 }
 
 .street-btn--primary {
-  color: white;
+  color: #ffffff !important;
   background: var(--color-accent);
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
 }
 
 .street-btn--primary:hover {
-  background: var(--color-accent-soft);
+  background: var(--color-accent-dark);
+  color: #ffffff !important;
   transform: translateY(-2px);
-  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 0 12px var(--color-accent-soft);
+  box-shadow: 0 4px 12px -1px var(--color-accent-soft), 0 0 12px var(--color-accent-soft);
 }
 
 .street-btn--ghost {
