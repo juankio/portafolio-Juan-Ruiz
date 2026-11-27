@@ -6,6 +6,7 @@ import { useAppSchema } from '~/composables/useAppSchema'
 import SectionHeader from '~/components/ui/SectionHeader.vue'
 import ArticleCard from '~/components/articles/ArticleCard.vue'
 import ArticleFilters from '~/components/articles/ArticleFilters.vue'
+import SpraySplatter from '~/components/graffiti/SpraySplatter.vue'
 
 const runtimeConfig = useRuntimeConfig()
 const siteUrl = (runtimeConfig.public.siteUrl as string) || 'https://juanmiguelruiz.lat'
@@ -77,9 +78,10 @@ useHead({
 </script>
 
 <template>
-  <div class="py-8 sm:py-12 lg:py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
-    <!-- Header -->
-    <div class="space-y-4">
+  <UContainer as="section" class="relative space-y-10 py-14 sm:py-20">
+    <SpraySplatter class="absolute -top-6 -right-4" size="lg" :opacity="0.08" />
+
+    <div class="relative z-10 space-y-6">
       <SectionHeader
         :overline="t('articles.sectionTitle')"
         :lead="t('articles.headline')"
@@ -90,7 +92,6 @@ useHead({
         </p>
       </SectionHeader>
 
-      <!-- Search & Filters Component -->
       <ArticleFilters
         v-model:search-query="searchQuery"
         v-model:selected-tag="selectedTag"
@@ -98,8 +99,10 @@ useHead({
       />
     </div>
 
-    <!-- Articles Grid -->
-    <div v-if="filteredArticles.length > 0" class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+    <div
+      v-if="filteredArticles.length > 0"
+      class="relative z-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8"
+    >
       <ArticleCard
         v-for="(article, idx) in filteredArticles"
         :key="article.slug"
@@ -108,13 +111,12 @@ useHead({
       />
     </div>
 
-    <!-- Empty State -->
     <div
       v-else
-      class="py-16 text-center rounded-2xl border space-y-4"
-      style="background: var(--color-surface-card); border-color: var(--color-border)"
+      class="relative z-10 border-sketchy animate-fade-in-up space-y-4 py-16 text-center"
+      style="background: var(--color-surface-card)"
     >
-      <p class="text-sm font-medium" style="color: var(--color-text-secondary)">
+      <p class="font-mono text-sm uppercase tracking-widest" style="color: var(--color-text-secondary)">
         {{ t('articles.emptySearch') }}
       </p>
       <button
@@ -125,5 +127,5 @@ useHead({
         {{ t('articles.clearFilters') }}
       </button>
     </div>
-  </div>
+  </UContainer>
 </template>

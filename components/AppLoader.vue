@@ -1,66 +1,55 @@
 <script setup lang="ts">
 import { ref, onMounted, onBeforeUnmount, nextTick } from 'vue'
-import { animate, svg, remove } from 'animejs'
+import { animate, svg, remove, type JSAnimation } from 'animejs'
 import PaintDrip from './graffiti/PaintDrip.vue'
 
 const isLoaded = ref(false)
-const pathRef = ref(null)
+const pathRef = ref<SVGPathElement | null>(null)
 
-let drawAnimation: any = null
+let drawAnimation: JSAnimation | null = null
 let fallbackTimer: number | null = null
+let domReadyListener: (() => void) | null = null
+
+// Margen para que Vue hidrate y pinte el layout tras el DOM interactive: el splash es un flash de identidad, no una puerta.
+const HYDRATION_MARGIN_MS = 250
+// Techo absoluto de vida del splash (redes lentas o un listener perdido nunca retienen al usuario).
+const SPLASH_FALLBACK_MS = 2500
 
 onMounted(async () => {
-  await nextTick()
-  if (pathRef.value) {
-    // Estilo Vercel/Linear: La línea se dibuja y desdibuja suavemente, sin puntos extraños.
-    drawAnimation = animate(svg.createDrawable(pathRef.value), {
-      draw: '0 1',
-      ease: 'inOutSine',
-      duration: 1400,
-      direction: 'alternate', // Dibuja hacia adelante y luego en reversa
-      loop: true
-    })
-  }
-
-  // --- LÓGICA DE CARGA REAL ---
   const finishLoading = () => {
-    if (isLoaded.value) return // Evitar doble ejecución
+    if (isLoaded.value) return
     isLoaded.value = true
     if (fallbackTimer) clearTimeout(fallbackTimer)
-    
-    // Mata la animación para liberar memoria
     if (pathRef.value) remove(pathRef.value)
   }
 
-  const startTime = Date.now()
-  const minTime = 1200
+  fallbackTimer = window.setTimeout(finishLoading, SPLASH_FALLBACK_MS)
 
-  const handleLoad = () => {
-    const elapsedTime = Date.now() - startTime
-    if (elapsedTime < minTime) {
-      window.setTimeout(finishLoading, minTime - elapsedTime)
-    } else {
-      finishLoading()
-    }
-  }
+  const reveal = () => { window.setTimeout(finishLoading, HYDRATION_MARGIN_MS) }
 
-  // 1. Escuchar cuando todo el contenido de la ventana ha cargado
-  if (document.readyState === 'complete') {
-    handleLoad()
+  // 'interactive' (o superior) significa HTML parseado y pintándose: suficiente para retirar el splash.
+  if (document.readyState === 'loading') {
+    domReadyListener = reveal
+    document.addEventListener('DOMContentLoaded', reveal)
   } else {
-    window.addEventListener('load', handleLoad)
+    reveal()
   }
 
-  // 2. Fallback de seguridad: 8 segundos máximo
-  fallbackTimer = window.setTimeout(finishLoading, 8000)
-  
-  onBeforeUnmount(() => {
-    window.removeEventListener('load', handleLoad)
-  })
+  await nextTick()
+  if (pathRef.value) {
+    drawAnimation = animate(svg.createDrawable(pathRef.value), {
+      draw: '0 1',
+      ease: 'inOutSine',
+      duration: 800,
+      direction: 'alternate',
+      loop: true
+    })
+  }
 })
 
 onBeforeUnmount(() => {
-  if (drawAnimation) drawAnimation.pause()
+  if (domReadyListener) document.removeEventListener('DOMContentLoaded', domReadyListener)
+  drawAnimation?.pause()
   if (pathRef.value) remove(pathRef.value)
   if (fallbackTimer) clearTimeout(fallbackTimer)
 })
@@ -70,7 +59,7 @@ onBeforeUnmount(() => {
   <Transition name="splash" mode="out-in">
     <div
       v-if="!isLoaded"
-      class="fixed inset-0 z-[99999] flex flex-col items-center justify-center transition-colors duration-300 bg-brick"
+      class="splash-overlay fixed inset-0 z-[99999] flex flex-col items-center justify-center transition-colors duration-300 bg-brick"
     >
       <div class="absolute inset-0 pointer-events-none bg-concrete opacity-50" />
       
@@ -124,11 +113,23 @@ onBeforeUnmount(() => {
 
 <style scoped>
 .splash-leave-active {
-  transition: opacity 0.6s cubic-bezier(0.8, 0, 0.2, 1), transform 0.6s cubic-bezier(0.8, 0, 0.2, 1);
+  transition: opacity 0.35s cubic-bezier(0.8, 0, 0.2, 1), transform 0.35s cubic-bezier(0.8, 0, 0.2, 1);
 }
 .splash-leave-to {
   opacity: 0;
   transform: translateY(-20px);
   pointer-events: none;
+}
+</style>
+
+<style>
+/* Retiro pre-hidratación: el script inline 'splash-retire' (app.vue) marca el <html> tras DCL+250ms
+   y este CSS mata el overlay sin esperar el montaje de Vue. Solo se toca la clase del <html>,
+   jamás el DOM del overlay, para no pisar el terreno de la hidratación. */
+html.splash-retired .splash-overlay {
+  opacity: 0;
+  pointer-events: none;
+  visibility: hidden;
+  transition: opacity 0.2s linear, visibility 0s linear 0.2s;
 }
 </style>

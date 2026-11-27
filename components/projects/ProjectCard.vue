@@ -12,7 +12,12 @@ const props = defineProps({
 const isLight = inject('isLight', ref(false))
 const { t } = useI18n()
 
-const imageState = ref('local') // 'local' -> '11ty' -> 'github' -> 'error'
+const projectsWithLocalShot = new Set(['cine-al-parque-'])
+
+// 'local' -> '11ty' -> 'github' -> 'error'
+const imageState = ref(
+  projectsWithLocalShot.has(props.project.name) ? 'local' : props.project.homepage ? '11ty' : 'github'
+)
 
 const getPreviewImage = (project) => {
   if (imageState.value === 'local') return `/projects/${project.name}.png`
