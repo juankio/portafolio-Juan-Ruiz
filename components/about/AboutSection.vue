@@ -3,6 +3,9 @@ import { inject, ref } from 'vue'
 import AboutText from './AboutText.vue'
 import AboutProfile from './AboutProfile.vue'
 import AboutSkills from './AboutSkills.vue'
+import ExperienceStrip from '~/components/experience/ExperienceStrip.vue'
+
+withDefaults(defineProps<{ showExperience?: boolean }>(), { showExperience: false })
 
 const isLight = inject('isLight', ref(false))
 
@@ -33,6 +36,7 @@ useTextSplit('.split-text-about', { stagger: 15, duration: 700 })
       <aside class="space-y-6">
         <AboutProfile :is-light="isLight" />
         <AboutSkills :is-light="isLight" />
+        <ExperienceStrip v-if="showExperience" />
       </aside>
     </div>
   </UContainer>

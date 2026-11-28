@@ -3,40 +3,40 @@ export const messages = {
     seo: {
       locale: 'es_CO',
       index: {
-        title: 'Juan Miguel Ruiz | Ingeniero Full-Stack & Especialista Vue/Nuxt',
+        title: 'Juan Miguel Ruiz — Full-Stack Vue/Nuxt (Villavicencio, Colombia)',
         description: 'Juan Miguel Ruiz es Ingeniero de Software Full-Stack en Colombia. Especializado en Vue 3, Nuxt 3, TypeScript y arquitecturas web de alto rendimiento para clientes globales.',
         keywords: 'ingeniero de software, desarrollador full-stack, vue 3, nuxt 3, typescript, frontend architect, desarrollo web colombia, software engineer remote, pwa specialist, Juan Miguel Ruiz, juankio',
-        ogTitle: 'Juan Miguel Ruiz | Ingeniero Full-Stack & Especialista Vue/Nuxt',
+        ogTitle: 'Juan Miguel Ruiz — Full-Stack Vue/Nuxt (Villavicencio, Colombia)',
         ogDescription: 'Ingeniería de software, arquitecturas escalables e interfaces fluidas con Vue 3, Nuxt 3 y TypeScript.',
-        twitterTitle: 'Juan Miguel Ruiz | Ingeniero Full-Stack & Especialista Vue/Nuxt',
+        twitterTitle: 'Juan Miguel Ruiz — Full-Stack Vue/Nuxt (Villavicencio, Colombia)',
         twitterDescription: 'Ingeniería de software, arquitecturas escalables e interfaces fluidas con Vue 3, Nuxt 3 y TypeScript.'
       },
       about: {
-        title: 'Sobre mí — Juan Miguel Ruiz | Ingeniero de Software',
+        title: 'Sobre mí — Juan Miguel Ruiz',
         description: 'Conoce a Juan Miguel Ruiz: Ingeniero de Software Full-Stack especializado en arquitecturas web escalables con Vue 3, Nuxt 3 y TypeScript para equipos y empresas globales.',
         keywords: 'juan miguel ruiz, ingeniero de software colombia, arquitecto frontend, perfil profesional, desarrollador nuxt, desarrollador vue, typescript developer',
-        ogTitle: 'Sobre Juan Miguel Ruiz | Ingeniero de Software',
+        ogTitle: 'Sobre mí — Juan Miguel Ruiz',
         ogDescription: 'Perfil profesional, trayectoria técnica y stack moderno de Juan Miguel Ruiz.'
       },
       projects: {
-        title: 'Proyectos — Juan Miguel Ruiz | Software & Aplicaciones Web',
+        title: 'Proyectos — Juan Miguel Ruiz',
         description: 'Explora proyectos de software, aplicaciones web de alto rendimiento y arquitecturas escalables construidas con Vue 3, Nuxt 3 y TypeScript.',
         keywords: 'proyectos software, portafolio desarrollo web, aplicaciones nuxt, pwa examples, frontend architecture, Juan Miguel Ruiz proyectos',
-        ogTitle: 'Portafolio de Software & Proyectos | Juan Miguel Ruiz',
+        ogTitle: 'Proyectos — Juan Miguel Ruiz',
         ogDescription: 'Plataformas web, aplicaciones interactivas y arquitecturas de alto rendimiento.'
       },
       articles: {
-        title: 'Artículos Técnicos — Juan Miguel Ruiz | Arquitectura Web & Rendimiento',
+        title: 'Artículos — Juan Miguel Ruiz',
         description: 'Artículos técnicos en profundidad sobre Vue 3, Nuxt 3, Core Web Vitals, PWAs offline, arquitecturas con IA y optimización GEO/IAO.',
         keywords: 'articulos tecnicos, nuxt 3 tutorial, vue 3 rendimiento, core web vitals 100, pwa offline, geo iao ai seo, juan miguel ruiz blog',
-        ogTitle: 'Artículos Técnicos & Arquitectura Web | Juan Miguel Ruiz',
+        ogTitle: 'Artículos — Juan Miguel Ruiz',
         ogDescription: 'Guías y deep-dives de arquitectura de software, rendimiento y tecnologías web modernas.'
       },
       contact: {
-        title: 'Contacto — Juan Miguel Ruiz | Consultoría & Desarrollo',
+        title: 'Contacto — Juan Miguel Ruiz',
         description: 'Conversemos sobre tu próximo producto digital o arquitectura de software. Disponible para consultoría y desarrollo de proyectos de alto impacto a nivel global.',
         keywords: 'contratar ingeniero software, consultoria web, desarrollo full-stack, contacto juan miguel ruiz, freelance software engineer',
-        ogTitle: 'Contacto | Juan Miguel Ruiz',
+        ogTitle: 'Contacto — Juan Miguel Ruiz',
         ogDescription: 'Inicia una conversación directa sobre arquitectura, desarrollo de software y productos digitales.'
       },
       schema: {
@@ -107,6 +107,45 @@ export const messages = {
         }
       ]
     },
+    experience: {
+      sectionTitle: 'Experiencia',
+      headline: 'Trabajo real para',
+      headlineAccent: 'empresas reales',
+      hint: 'Sistemas en producción',
+      stripCta: 'Ver trayectoria completa',
+      repoLabel: 'Ver repositorio',
+      entries: [
+        {
+          entity: 'AG Industrial Services',
+          kind: 'Empresa · Taller industrial',
+          role: 'Desarrollo Full-Stack (frontend + backend + infraestructura)',
+          period: '2026 — En producción',
+          description: 'Sistema integral de gestión de taller industrial operando en producción real: inventario, órdenes de trabajo, contabilidad con gráficos y exportación CSV, asignación de operarios con RBAC de 3 roles (dueño, operario, contadora), solicitud de materiales y tracking público de órdenes para clientes vía link mágico de WhatsApp. Backend on-premise en el servidor del taller (Debian 12 + Docker) con NestJS + Prisma + SQLite (WAL); frontend Nuxt 3 mobile-first en Vercel con compresión WebP vía Sharp.',
+          highlights: [
+            '107/107 tests backend',
+            'e2e 95/95',
+            'p95 ~109ms · 100 lecturas concurrentes (autocannon, 0 errores)',
+            'PWA con Service Worker',
+            '3 usuarios internos en operación diaria'
+          ]
+        },
+        {
+          entity: 'Fundación Cruzando Fronteras',
+          kind: 'Fundación · Bienestar familiar',
+          role: 'Diseño y desarrollo web',
+          period: '2024',
+          description: 'Sitio web institucional para una fundación de bienestar familiar con programas de educación, salud y recreación. Construido con Nuxt 3 + Tailwind CSS y desplegado en Vercel.',
+          url: 'https://github.com/juankio/cruzandoFronteras'
+        },
+        {
+          entity: 'Parquesoft',
+          kind: 'Empresa · Colombia',
+          role: 'Automatización de procesos internos',
+          period: '',
+          description: 'Automatización de procesos internos con una reducción del 50% en los costos operativos.'
+        }
+      ]
+    },
     projects: {
       sectionTitle: 'Proyectos',
       headline: 'Líneas de código con',
@@ -118,7 +157,7 @@ export const messages = {
       repo: 'Repositorio',
       stars: 'estrellas',
       updated: 'Actualizado',
-      noDescription: 'Repositorio en desarrollo continuo sin descripción pública aún.',
+      noDescription: 'Proyecto en desarrollo continuo.',
       viewCode: 'Ver código',
       viewDemo: 'Ver demo'
     },
@@ -210,6 +249,12 @@ export const messages = {
           place: 'Anthropic Courses',
           period: '2026',
           detail: 'Diseño avanzado de agentes de IA, arquitecturas con tool use y prompt engineering estructurado.'
+        },
+        {
+          title: 'MongoDB Associate Developer',
+          place: 'MongoDB University',
+          period: '2026',
+          detail: 'Credencial de desarrollador asociado emitida por MongoDB University.'
         },
         {
           title: 'Sistemas en Producción & Open-Source',
@@ -322,40 +367,40 @@ export const messages = {
     seo: {
       locale: 'en_US',
       index: {
-        title: 'Juan Miguel Ruiz | Full-Stack Software Engineer · Vue & Nuxt Specialist',
+        title: 'Juan Miguel Ruiz — Full-Stack Vue/Nuxt Developer (Villavicencio, Colombia)',
         description: 'Juan Miguel Ruiz is a Full-Stack Software Engineer based in Colombia. Specializing in Vue 3, Nuxt 3, TypeScript, and high-performance web architectures for global companies.',
         keywords: 'software engineer, full-stack developer, vue 3 specialist, nuxt 3 developer, typescript, frontend architect, remote software engineer, web applications, high-performance web, Juan Miguel Ruiz, juankio',
-        ogTitle: 'Juan Miguel Ruiz | Full-Stack Software Engineer · Vue & Nuxt Specialist',
+        ogTitle: 'Juan Miguel Ruiz — Full-Stack Vue/Nuxt Developer (Villavicencio, Colombia)',
         ogDescription: 'Software engineering, scalable architectures, and fluid user interfaces built with Vue 3, Nuxt 3, and TypeScript.',
-        twitterTitle: 'Juan Miguel Ruiz | Full-Stack Software Engineer · Vue & Nuxt Specialist',
+        twitterTitle: 'Juan Miguel Ruiz — Full-Stack Vue/Nuxt Developer (Villavicencio, Colombia)',
         twitterDescription: 'Software engineering, scalable architectures, and fluid user interfaces built with Vue 3, Nuxt 3, and TypeScript.'
       },
       about: {
-        title: 'About me — Juan Miguel Ruiz | Software Engineer',
+        title: 'About me — Juan Miguel Ruiz',
         description: 'Learn about Juan Miguel Ruiz: Full-Stack Software Engineer specialized in Vue 3, Nuxt 3, and high-performance digital products for global teams.',
         keywords: 'Juan Miguel Ruiz, software engineer biography, full-stack engineer, frontend architect, vue specialist, nuxt developer, typescript engineer',
-        ogTitle: 'About Juan Miguel Ruiz | Software Engineer',
+        ogTitle: 'About me — Juan Miguel Ruiz',
         ogDescription: 'Professional background, technical expertise, and modern stack of Juan Miguel Ruiz.'
       },
       projects: {
-        title: 'Projects — Juan Miguel Ruiz | Software & Web Architectures',
+        title: 'Projects — Juan Miguel Ruiz',
         description: 'Explore selected software projects, scalable web applications, and interactive platforms engineered with Vue 3, Nuxt 3, and TypeScript.',
         keywords: 'software projects, web architecture portfolio, vue apps, nuxt projects, pwa portfolio, Juan Miguel Ruiz work',
-        ogTitle: 'Projects & Web Architecture | Juan Miguel Ruiz',
+        ogTitle: 'Projects — Juan Miguel Ruiz',
         ogDescription: 'High-performance web apps, interactive platforms, and scalable digital systems.'
       },
       articles: {
-        title: 'Technical Articles — Juan Miguel Ruiz | Web Architecture & Performance',
+        title: 'Articles — Juan Miguel Ruiz',
         description: 'In-depth technical write-ups on Vue 3, Nuxt 3, Core Web Vitals, offline PWAs, AI architectures, and GEO/IAO optimization.',
         keywords: 'technical articles, nuxt 3 optimization, vue 3 performance, core web vitals, pwa offline, geo iao ai seo, Juan Miguel Ruiz engineering',
-        ogTitle: 'Technical Articles & Web Architecture | Juan Miguel Ruiz',
+        ogTitle: 'Articles — Juan Miguel Ruiz',
         ogDescription: 'Deep dives on software architecture, extreme web performance, and modern frontend engineering.'
       },
       contact: {
-        title: 'Contact — Juan Miguel Ruiz | Engineering & Consulting',
+        title: 'Contact — Juan Miguel Ruiz',
         description: 'Get in touch to discuss your next software project, product architecture, or engineering consultation. Working remotely with teams worldwide.',
         keywords: 'hire software engineer, technical consulting, full-stack engineer contact, freelance software architect, Juan Miguel Ruiz contact',
-        ogTitle: 'Contact | Juan Miguel Ruiz',
+        ogTitle: 'Contact — Juan Miguel Ruiz',
         ogDescription: 'Direct communication for technical architecture, software development, and digital products.'
       },
       schema: {
@@ -426,6 +471,45 @@ export const messages = {
         }
       ]
     },
+    experience: {
+      sectionTitle: 'Experience',
+      headline: 'Real work for',
+      headlineAccent: 'real companies',
+      hint: 'Production systems',
+      stripCta: 'View full track record',
+      repoLabel: 'View repository',
+      entries: [
+        {
+          entity: 'AG Industrial Services',
+          kind: 'Company · Industrial workshop',
+          role: 'Full-Stack Development (frontend + backend + infrastructure)',
+          period: '2026 — In production',
+          description: 'Complete industrial workshop management system running in real production: inventory, work orders, accounting with charts and CSV export, operator assignment with 3-role RBAC (owner, operator, accountant), material requests, and public order tracking for clients via WhatsApp magic links. On-premise backend on the workshop server (Debian 12 + Docker) with NestJS + Prisma + SQLite (WAL); Nuxt 3 mobile-first frontend on Vercel with Sharp WebP compression.',
+          highlights: [
+            '107/107 backend tests',
+            'e2e 95/95',
+            'p95 ~109ms · 100 concurrent reads (autocannon, 0 errors)',
+            'PWA with Service Worker',
+            '3 internal users operating daily'
+          ]
+        },
+        {
+          entity: 'Fundación Cruzando Fronteras',
+          kind: 'Foundation · Family welfare',
+          role: 'Web design & development',
+          period: '2024',
+          description: 'Institutional website for a family welfare foundation running education, health, and recreation programs. Built with Nuxt 3 + Tailwind CSS and deployed on Vercel.',
+          url: 'https://github.com/juankio/cruzandoFronteras'
+        },
+        {
+          entity: 'Parquesoft',
+          kind: 'Company · Colombia',
+          role: 'Internal process automation',
+          period: '',
+          description: 'Internal process automation delivering a 50% reduction in operating costs.'
+        }
+      ]
+    },
     projects: {
       sectionTitle: 'Projects',
       headline: 'Lines of code with',
@@ -437,7 +521,7 @@ export const messages = {
       repo: 'Repository',
       stars: 'stars',
       updated: 'Updated',
-      noDescription: 'Active project repository currently in private iteration.',
+      noDescription: 'Project in continuous development.',
       viewCode: 'View code',
       viewDemo: 'Live demo'
     },
@@ -529,6 +613,12 @@ export const messages = {
           place: 'Anthropic Courses',
           period: '2026',
           detail: 'Advanced AI agent architecture, tool-calling pipelines, and structured prompt engineering.'
+        },
+        {
+          title: 'MongoDB Associate Developer',
+          place: 'MongoDB University',
+          period: '2026',
+          detail: 'Associate developer credential issued by MongoDB University.'
         },
         {
           title: 'Open-Source & Production Systems',

@@ -142,6 +142,22 @@ export interface BreadcrumbListSchema {
   itemListElement: BreadcrumbListItemSchema[]
 }
 
+export interface WorkExperienceOrganization {
+  '@type': 'Organization'
+  name: string
+  url?: string
+}
+
+export interface WorkExperienceNode {
+  '@type': 'OrganizationRole'
+  '@id': string
+  name: string
+  description: string
+  roleName: string
+  startDate?: string
+  worksFor: WorkExperienceOrganization
+}
+
 export interface TechArticleInput {
   headline: string
   description: string
@@ -328,6 +344,48 @@ export function getPersonSchema(siteUrl: string, t?: I18nTranslateFn): PersonSch
       }
     ]
   }
+}
+
+/**
+ * Genera los nodos OrganizationRole de experiencia laboral verificable.
+ * Patrón canónico de schema.org: el Role reifica la propiedad (worksFor) y
+ * cualifica la relación con roleName y startDate.
+ */
+export function getWorkExperienceSchema(siteUrl: string): WorkExperienceNode[] {
+  const base = cleanSiteUrl(siteUrl)
+
+  return [
+    {
+      '@type': 'OrganizationRole',
+      '@id': `${base}/#work-ag-industrial-services`,
+      name: 'Desarrollo Full-Stack — AG Industrial Services',
+      roleName: 'Desarrollo Full-Stack (frontend + backend + infraestructura)',
+      startDate: '2026',
+      description: 'Sistema integral de gestión de taller industrial en producción real: inventario, órdenes de trabajo, contabilidad con gráficos y exportación CSV, RBAC de 3 roles (dueño, operario, contadora), solicitud de materiales y tracking público de órdenes para clientes vía link mágico de WhatsApp. Stack: Nuxt 3 (mobile-first), NestJS + Prisma + SQLite (WAL), Sharp (compresión WebP), backend on-premise (Debian 12 + Docker), frontend en Vercel. Verificado: 107/107 tests backend, e2e 95/95, p95 ~109ms con 100 lecturas concurrentes (autocannon, 0 errores), PWA con Service Worker.',
+      worksFor: { '@type': 'Organization', name: 'AG Industrial Services' }
+    },
+    {
+      '@type': 'OrganizationRole',
+      '@id': `${base}/#work-fundacion-cruzando-fronteras`,
+      name: 'Diseño y desarrollo web — Fundación Cruzando Fronteras',
+      roleName: 'Diseño y desarrollo web',
+      startDate: '2024',
+      description: 'Sitio web institucional para una fundación de bienestar familiar con programas de educación, salud y recreación. Nuxt 3 + Tailwind CSS, desplegado en Vercel. Repositorio público: https://github.com/juankio/cruzandoFronteras',
+      worksFor: {
+        '@type': 'Organization',
+        name: 'Fundación Cruzando Fronteras',
+        url: 'https://github.com/juankio/cruzandoFronteras'
+      }
+    },
+    {
+      '@type': 'OrganizationRole',
+      '@id': `${base}/#work-parquesoft`,
+      name: 'Automatización de procesos internos — Parquesoft',
+      roleName: 'Automatización de procesos internos',
+      description: 'Automatización de procesos internos en Parquesoft (Colombia) con una reducción del 50% en los costos operativos.',
+      worksFor: { '@type': 'Organization', name: 'Parquesoft' }
+    }
+  ]
 }
 
 /**
@@ -627,6 +685,7 @@ export const useAppSchema = () => {
     getProfilePageSchema,
     getCollectionPageSchema,
     getContactPageSchema,
+    getWorkExperienceSchema,
     createSchemaGraph
   }
 }

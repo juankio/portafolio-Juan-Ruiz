@@ -59,6 +59,25 @@ const profileSchema = z.object({
       status: z.string()
     })
   ),
+  workExperience: z.array(
+    z.object({
+      name: z.string(),
+      role: z.string(),
+      description: z.string(),
+      startDate: z.string().optional(),
+      status: z.string().optional(),
+      metrics: z.array(z.string()).optional(),
+      url: z.string().url().optional()
+    })
+  ),
+  certifications: z.array(
+    z.object({
+      name: z.string(),
+      issuer: z.string(),
+      year: z.string(),
+      verificationUrl: z.string().url().optional()
+    })
+  ),
   articles: z.array(
     z.object({
       slug: z.string(),
@@ -245,6 +264,41 @@ export default defineEventHandler((event): ApiResponse<ProfileData> => {
         degree: 'Tecnología en Desarrollo de Software',
         period: '2022 - 2025',
         status: 'Completado'
+      }
+    ],
+    workExperience: [
+      {
+        name: 'AG Industrial Services',
+        role: 'Desarrollo Full-Stack (frontend + backend + infraestructura)',
+        description: 'Sistema integral de gestión de taller industrial operando en producción real: inventario, órdenes de trabajo, contabilidad con gráficos y exportación CSV, asignación de operarios con RBAC de 3 roles (dueño, operario, contadora), solicitud de materiales y tracking público de órdenes para clientes vía link mágico de WhatsApp. Stack: Nuxt 3 (mobile-first), NestJS + Prisma + SQLite (WAL), Sharp (compresión WebP), backend on-premise (Debian 12 + Docker), frontend en Vercel.',
+        startDate: '2026',
+        status: 'En producción',
+        metrics: [
+          '107/107 tests backend aprobados',
+          '95/95 pruebas e2e aprobadas',
+          'p95 ~109ms con 100 lecturas concurrentes (autocannon, 0 errores)',
+          'PWA con Service Worker y cache headers',
+          '~3 usuarios internos operando diariamente'
+        ]
+      },
+      {
+        name: 'Fundación Cruzando Fronteras',
+        role: 'Diseño y desarrollo web',
+        description: 'Sitio web institucional para una fundación de bienestar familiar: programas de educación, salud y recreación. Nuxt 3 + Tailwind CSS, desplegado en Vercel.',
+        startDate: '2024',
+        url: 'https://github.com/juankio/cruzandoFronteras'
+      },
+      {
+        name: 'Parquesoft',
+        role: 'Automatización de procesos internos',
+        description: 'Automatización de procesos internos con una reducción del 50% en los costos operativos.'
+      }
+    ],
+    certifications: [
+      {
+        name: 'MongoDB Associate Developer',
+        issuer: 'MongoDB University',
+        year: '2026'
       }
     ],
     articles: [

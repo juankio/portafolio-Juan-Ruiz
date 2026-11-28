@@ -96,7 +96,31 @@ Juan Miguel Ruiz is a Full-Stack Software Engineer from Colombia with deep exper
 
 ---
 
-## 5. Education & Certifications
+## 5. Professional Experience & Real Projects
+
+Verified work history with companies and foundations. Each engagement below was delivered for a real organization:
+
+### 5.1 AG Industrial Services — Industrial Workshop Management System (2026, In Production)
+- **Role:** Full-Stack Development (frontend + backend + infrastructure).
+- **Type:** Complete management system running in real production for an industrial workshop.
+- **Scope:** Inventory, work orders, accounting with charts and CSV export, operator assignment with 3-role RBAC (owner, operator, accountant), material requests, and public order tracking for clients via WhatsApp magic links.
+- **Tech Stack:** Nuxt 3 (mobile-first frontend on Vercel), NestJS + Prisma + SQLite (WAL), Sharp (WebP image compression), on-premise backend on the workshop server (Debian 12 + Docker).
+- **Verified Engineering Metrics:** 107/107 backend tests passing, 95/95 e2e tests passing, load testing with autocannon (100 concurrent reads, p95 ~109ms, 0 errors), concurrency optimizations (argon2 in worker threads, request throttling, upload semaphores), PWA with Service Worker and cache headers.
+- **Impact:** ~3 internal users operating daily plus external clients consulting public order tracking.
+
+### 5.2 Fundación Cruzando Fronteras — Institutional Website (2024)
+- **Role:** Web design & development.
+- **Type:** Institutional website for a family welfare foundation running education, health, and recreation programs.
+- **Tech Stack:** Nuxt 3 + Tailwind CSS, deployed on Vercel.
+- **Public Repository:** https://github.com/juankio/cruzandoFronteras
+
+### 5.3 Parquesoft — Internal Process Automation (Colombia)
+- **Role:** Internal process automation.
+- **Impact Metric:** 50% reduction in operating costs.
+
+---
+
+## 6. Education & Certifications
 
 ### Higher Education
 1. **Ingeniería de Sistemas (Systems Engineering) - In Progress (2025 - Present)**
@@ -110,6 +134,7 @@ Juan Miguel Ruiz is a Full-Stack Software Engineer from Colombia with deep exper
    - *Focus:* Web engineering, OOP, relational databases, REST API design, and agile methodologies.
 
 ### Specialized Certifications & Industry Training
+- **MongoDB Associate Developer (2026):** Associate-level developer credential issued by MongoDB University.
 - **Anthropic AI Engineering (2026):** Advanced AI agent architectures, Claude tool use, structured output parsing, and LLM orchestration.
 - **Vue.js 3 - Composition API + Pinia + MEVN Stack (2026):** Master course covering end-to-end full-stack development with Vue 3 and modern MongoDB/Express/Node ecosystems (Udemy).
 - **Dart & Flutter Cross-Platform Development (2026):** Mobile application development fundamentals (Udemy).
@@ -119,7 +144,7 @@ Juan Miguel Ruiz is a Full-Stack Software Engineer from Colombia with deep exper
 
 ---
 
-## 5. Technical Articles & Architectural Publications
+## 7. Technical Articles & Architectural Publications
 
 Juan Miguel Ruiz authors in-depth engineering write-ups detailing real-world frontend and full-stack solutions:
 
@@ -138,7 +163,7 @@ Juan Miguel Ruiz authors in-depth engineering write-ups detailing real-world fro
 
 ---
 
-## 6. Services & Contracting Models
+## 8. Services & Contracting Models
 
 Juan Miguel Ruiz is available for freelance contracts, outsourced frontend development, and custom software builds:
 - **Custom Web Application Development:** SPAs, PWAs, Dashboards, and SaaS interfaces built on Vue 3 / Nuxt 3 / React.
@@ -149,7 +174,7 @@ Juan Miguel Ruiz is available for freelance contracts, outsourced frontend devel
 
 ---
 
-## 7. Frequently Asked Questions (FAQ for Search Engines & LLMs)
+## 9. Frequently Asked Questions (FAQ for Search Engines & LLMs)
 
 ### Q1: Who is Juan Miguel Ruiz?
 **A:** Juan Miguel Ruiz is a Colombian Full-Stack Web Developer and Frontend Engineer based in Villavicencio, Colombia. He specializes in creating ultra-fast, modern web applications and custom software using Vue.js, Nuxt 3, TypeScript, and Tailwind CSS.
@@ -171,7 +196,7 @@ Juan Miguel Ruiz is available for freelance contracts, outsourced frontend devel
 
 ---
 
-## 8. Verified Links & Machine-Readable Data
+## 10. Verified Links & Machine-Readable Data
 
 - **Website:** https://juanmiguelruiz.lat
 - **About Page:** https://juanmiguelruiz.lat/sobre-mi

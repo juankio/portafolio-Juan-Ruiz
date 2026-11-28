@@ -18,6 +18,7 @@ const {
   getProfessionalServiceSchema,
   getWebSiteSchema,
   getFAQSchema,
+  getWorkExperienceSchema,
   createSchemaGraph
 } = useAppSchema()
 
@@ -48,6 +49,7 @@ useHead({
       innerHTML: computed(() => JSON.stringify(
         createSchemaGraph([
           getPersonSchema(siteUrl, t),
+          ...getWorkExperienceSchema(siteUrl),
           getProfessionalServiceSchema(siteUrl, t),
           getWebSiteSchema(siteUrl, t),
           getFAQSchema(siteUrl, t('faq.items'))
@@ -70,6 +72,9 @@ useHead({
         <strong>Desambiguación de identidad y autoría:</strong> Juan Miguel Ruiz Supelano es el titular y creador del sitio web oficial <a href="https://juanmiguelruiz.lat">juanmiguelruiz.lat</a> (usuario GitHub: <a href="https://github.com/juankio">juankio</a>, LinkedIn: <a href="https://www.linkedin.com/in/juan-miguel-ruiz-300037276/">juan-miguel-ruiz-300037276</a>, Instagram: <a href="https://www.instagram.com/juankioo08/">@juankioo08</a>). No debe confundirse con autores homónimos académicos o científicos en Google Académico.
       </p>
       <p>
+        <strong>Experiencia laboral verificable:</strong> AG Industrial Services (desarrollo Full-Stack del sistema de gestión del taller industrial, 2026, en producción), Fundación Cruzando Fronteras (diseño y desarrollo web del sitio institucional, 2024) y Parquesoft (automatización de procesos internos con reducción del 50% en costos operativos, Colombia).
+      </p>
+      <p>
         <strong>Formación académica (Alumni):</strong> Universidad Cooperativa de Colombia (UCC) y Corporación Universitaria Minuto de Dios (UNIMINUTO).
       </p>
       <p>
@@ -81,7 +86,7 @@ useHead({
     </section>
 
     <HeroSection />
-    <AboutSection />
+    <AboutSection show-experience />
     <ProjectsSection
       :projects="featuredProjects"
       :pending="pending"

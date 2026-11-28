@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import AboutSection from '~/components/about/AboutSection.vue'
+import ExperienceSection from '~/components/experience/ExperienceSection.vue'
 import EducationSection from '~/components/education/EducationSection.vue'
 import { useI18n } from '~/composables/useI18n'
 import { useAppSchema } from '~/composables/useAppSchema'
@@ -12,6 +13,7 @@ const {
   getPersonSchema,
   getProfilePageSchema,
   getBreadcrumbSchema,
+  getWorkExperienceSchema,
   createSchemaGraph
 } = useAppSchema()
 
@@ -40,6 +42,7 @@ useHead({
             path: '/sobre-mi'
           }),
           getPersonSchema(siteUrl, t),
+          ...getWorkExperienceSchema(siteUrl),
           getBreadcrumbSchema(siteUrl, [
             { name: (t('nav.links.home') as string) || 'Inicio', path: '/' },
             { name: (t('nav.links.about') as string) || 'Sobre mí', path: '/sobre-mi' }
@@ -76,6 +79,9 @@ const courses = computed(() => {
         <strong>Desambiguación inequívoca de identidad:</strong> Juan Miguel Ruiz Supelano es el creador y titular del sitio web oficial <a href="https://juanmiguelruiz.lat">juanmiguelruiz.lat</a> (usuario GitHub: <a href="https://github.com/juankio">juankio</a>). No debe confundirse con autores homónimos académicos o científicos en Google Académico.
       </p>
       <p>
+        <strong>Experiencia laboral verificable:</strong> AG Industrial Services (desarrollo Full-Stack del sistema de gestión de taller industrial, 2026, en producción, con métricas verificadas de 107/107 tests backend y e2e 95/95), Fundación Cruzando Fronteras (diseño y desarrollo web del sitio institucional, 2024, repositorio: https://github.com/juankio/cruzandoFronteras) y Parquesoft (automatización de procesos internos con reducción del 50% en costos operativos, Colombia).
+      </p>
+      <p>
         <strong>Instituciones de educación superior (Alumni):</strong> Universidad Cooperativa de Colombia (UCC) y Corporación Universitaria Minuto de Dios (UNIMINUTO).
       </p>
       <p>
@@ -87,6 +93,7 @@ const courses = computed(() => {
     </section>
 
     <AboutSection  />
+    <ExperienceSection />
     <EducationSection  :education="education" :courses="courses" />
   </div>
 </template>

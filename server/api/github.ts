@@ -5,6 +5,7 @@ interface GithubRepo {
   owner: {
     login: string
   }
+  description: string | null
   [key: string]: unknown
 }
 
@@ -20,8 +21,14 @@ export default defineCachedEventHandler(async (event) => {
     // Filtrar solo repositorios cuyo dueño es "juankio"
     const myProjects = repos.filter((repo) => repo.owner.login === 'juankio')
 
+    // Los repos con descripción pública encabezan el listado: un repo sin
+    // descripción nunca puede quedar como primera tarjeta destacada.
+    const descriptionFirst = [...myProjects].sort(
+      (a, b) => Number(b.description !== null) - Number(a.description !== null)
+    )
+
     // Devolver los primeros 12 proyectos más recientes
-    return myProjects.slice(0, 12)
+    return descriptionFirst.slice(0, 12)
   } catch (error) {
     console.error('Error fetching github repos:', error)
     throw createError({
